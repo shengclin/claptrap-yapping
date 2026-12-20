@@ -1,0 +1,417 @@
+{
+  "date_str": "2026-12-17",
+  "generated_at": "2026-12-20T00:50:32.792757Z",
+  "total_fetched": 7,
+  "categories": [
+    "astro-ph"
+  ],
+  "papers": [
+    {
+      "arxiv_id": "2612.29438",
+      "version": 1,
+      "title": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
+      "authors": [
+        "Osase Omoruyi",
+        "Grant R. Tremblay",
+        "Michael Reefe",
+        "Francoise Combes",
+        "Megan Donahue",
+        "Jade A. Gray",
+        "Stefi A. Baum",
+        "Elizabeth L. Blanton",
+        "Esra Bulbul",
+        "Tracy E. Clarke",
+        "Thomas Connor",
+        "Timothy A. Davis",
+        "Alastair C. Edge",
+        "Louise O. V. Edwards",
+        "Andrew C. Fabian",
+        "Christine Forman",
+        "William R. Forman",
+        "Massimo Gaspari",
+        "Salmoli Ghosh",
+        "Pierre Guillard",
+        "Julie Hlavacek-Larrondo",
+        "Ralph P. Kraft",
+        "Yuan Li",
+        "Michael A. McDonald",
+        "Brian R. McNamara",
+        "Christopher P O'Dea",
+        "Patrick Ogle",
+        "J. B. Raymond Oonk",
+        "Fabio Pacucci",
+        "Scott W. Randall",
+        "H. R. Russell",
+        "Philippe Salomé",
+        "Aurora Simionescu",
+        "Yuanyuan Su",
+        "Ming Sun",
+        "Prathamesh Tamhane",
+        "Belinda Wilkes",
+        "Keduse Worku"
+      ],
+      "abstract": "Mechanical feedback from supermassive black holes offsets much of the radiative cooling in cool-core galaxy clusters, but how this feedback couples to the gas that has already condensed remains poorly understood. We investigate this coupling using JWST MIRI/MRS and NIRSpec spectroscopy of warm molecular hydrogen (H$_2$) across the central $\\sim 10$ kpc of the Abell 2597 brightest cluster galaxy, reaching spatial resolutions of $\\sim 250$ pc. The warm molecular gas forms narrow filaments and knots around the radio lobes and shares the bulk motions of the ionized gas, although the latter exhibits broader emission lines. The estimated $\\sim 8\\times10^7\\,M_\\odot$ reservoir of warm H$_2$ would radiate its thermal energy in $\\sim 10^2$ years at its observed luminosity, requiring continued heating or replenishment. The vibrational H$_2$ levels are systematically underpopulated relative to the rotational ladder, favoring collisional excitation, and gas in selected regions bordering the radio lobes is $\\sim 25$-$40$ K warmer than in nearby comparison regions. Magnetized shock models broadly reproduce the observed H$_2$ excitation, with a 60 km s$^{-1}$ shock model requiring $\\sim 3$% of the total mechanical power inferred from the X-ray cavities ($\\sim 2\\times10^{44}$ erg s$^{-1}$) to reproduce the luminosity of selected rotational H$_2$ lines. However, because we observe broadly similar H$_2$ excitation near and far from the radio lobes, heating likely extends beyond sites of direct jet--cloud interaction, potentially through turbulent dissipation, X-ray irradiation, or cosmic rays. Our results support a picture in which black hole feedback regulates not only the supply of cold gas but also its physical state, heating and stirring the fuel available for star formation without necessarily expelling it.",
+      "primary_category": "astro-ph.GA",
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-17T18:59:37Z",
+      "updated": "2026-12-17T18:59:37Z",
+      "abs_url": "https://arxiv.org/abs/2612.29438v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29438v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "galaxy clusters"
+      ],
+      "summary": "Using JWST MIRI/MRS and NIRSpec spectroscopy at ~250 pc resolution, the authors map warm molecular hydrogen in the central ~10 kpc of the Abell 2597 brightest cluster galaxy. They find filamentary H2 gas (~8e7 Msun) tracing radio lobes and ionized-gas bulk motions, with underpopulated vibrational levels consistent with collisional excitation and localized ~25-40 K heating near the lobes. Magnetized shock models reproduce the excitation with only ~3% of the inferred mechanical power, implying broader heating (turbulence, X-ray irradiation, cosmic rays) and that black hole feedback regulates the physical state of cold gas rather than simply expelling it.",
+      "impact_score": 7,
+      "impact_note": "High-resolution JWST molecular-gas observations directly address a key open question in cluster feedback, offering new constraints on how jets heat and stir star-forming fuel, though the interpretation remains model-dependent and limited to one cluster.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "JWST Cycle 2 GO Program 4094 (PI G. Tremblay): MIRI/MRS and NIRSpec spectroscopy of the Abell 2597 BCG, two visits (Nov 12-13, 2023; Oct 31, 2024), central ~10 kpc at ~250 pc resolution; archival Chandra, HST, MUSE, ALMA CO(2-1), Herschel, Spitzer data; total aperture ~2.312 arcsec radius.",
+        "method_and_assumptions": "Emission-line and stellar-continuum fitting with LOKI; extinction correction (A_V=2.14); H2 excitation diagrams (ln(N_u/g_u) vs E_u/k_B) with two-temperature LTE fits (100-900 K and 900-4000 K) and power-law temperature distribution (Togi & Smith 2016); ortho-to-para ratio fixed at 3; optically thin assumption; PSF matching for S(3)/S(1) ratios; Monte Carlo propagation of flux errors plus 10% per-line systematic; magnetized shock models for energetics.",
+        "key_results": "Warm H2 mass: (4.4±0.6)e7 Msun (two-temperature LTE, dominated by ~458 K component) and (8.1 +2.4/-3.0)e7 Msun (power-law, n=4.65 +0.14/-0.11, T_l=260 +30/-26 K, upper cutoff 2000 K), ~4% of ALMA cold H2 mass (2.0e9 Msun). Excitation: T1=458±19 K, T2=1324±51 K, v>=1 fit T~2865 K (~2900 K); S(3)/S(1) regions bordering radio lobes are 25-40 K warmer (e.g., aperture 1: 430.0 +9.4/-8.6 K vs aperture 2: 405.5 +3.0/-3.1 K; aperture 3: 457.5 +1.3/-1.1 K vs aperture 4: 417.9 +1.5/-1.6 K). H2 0-0 S(1)-S(9) luminosity 2.23e42 erg/s (~5% of filament-base cavity power 4.1e43 erg/s; ~1.1% of total ~2e44 erg/s). Shock model C: 1.90e42 erg/s in five ortho-H2 lines vs observed 1.69e42 erg/s; required shock power 6.41e42 erg/s (~3.2% of total cavity power). Cooling time ~100 yr; warm H2 would radiate thermal energy in ~10^2 yr.",
+        "caveats": "Single-object study (one BCG); warm H2 mass depends on assumed temperature cutoff (1500 K poor fit; 2000 vs 3000 K changes mass) and on OPR=3; two-temperature vs power-law masses differ by factor ~2; extinction correction near the 9.7 µm silicate trough could bias contrasts (relaxing it changes contrasts by only ~5 K); shock energetics assume model C and that molecular lines carry ~30% of mechanical power; total radiative losses across all phases may exceed estimates by an order of magnitude; no direct measurement of heating mechanism (turbulence, X-ray irradiation, cosmic rays all viable).",
+        "relevance": "Directly probes how AGN jet feedback couples to condensed cold gas in a cool-core cluster BCG, quantifying warm H2 mass, excitation, and shock energetics; provides a reusable multiphase excitation/energetics framework and a concrete constraint (~3% of cavity power) on jet-to-molecular-gas coupling relevant to cluster feedback models and star formation in BCGs.",
+        "code_links": [],
+        "tool_calls_used": 5,
+        "figure_insights": "Figure 7: PSF-matched S(3)/S(1) map shows orange/brown (high ratio, ~2.25-3) filamentary gas along the jet axis near the radio lobes, with purple (low ratio, ~1-1.4) regions off-axis; unmatched map shows similar but noisier structure. Upper-right excitation diagram: rotational ladder (v=0 squares) follows the power-law fit (blue) closely, while v=1 (circles) is systematically underpopulated relative to v=0, and v=3 (triangles) deviates at high energy; two-temperature LTE (orange dashed) underpredicts the high-energy tail. Lower-right: regional aperture excitation diagrams (total, nucleus, northern lobe, western knot, eastern knot, faint aperture) are nearly identical at low energy, diverging only at high E_u, consistent with similar excitation near and far from the lobes.",
+        "figures": [
+          {
+            "index": 7,
+            "caption": "Figure 7: H2H_{2} excitation in A2597. The maps on the left show the H2H_{2} 0–0 S(3)/S(1) flux ratio with (top) and without (bottom) PSF matching, both on the native S(3) grid. For the upper-left map, we smooth S(3) to the S(1) line’s resolution, shown by the gray circle in the lower-left map. The 0.′′510\\aas@@fstack{\\prime\\prime}51-diameter apertures sample the northern filament (1), gas immediately to its west (2), the southern radio-lobe edge (3), and gas outside the lobe at the same projected nuclear distance (4). Both maps reveal elevated excitation temperatures along portions of the radio lobes. The upper-right excitation diagram shows the total-aperture rotational ladder with a two-temperature LTE fit (dashed orange) and a continuous power-law temperature distribution (Togi and Smi",
+            "image_url": "https://arxiv.org/html/2612.29438v1/fig7_h2_excitation.png"
+          },
+          {
+            "index": 1,
+            "caption": "Figure 1: Multiwavelength view of Abell 2597. Left: Chandra 0.5–7.0 keV X-rays trace the hot intracluster medium (blue), HST F702W traces the stellar light from cluster galaxies (white), and MUSE Hα\\alpha traces the ionized filaments (pink). Dark pockets in the X-ray atmosphere are cavities carved out by expanding radio lobes powered by the BCG’s supermassive black hole, two of which are labeled. Dotted orange arcs mark a weak shock front at a radius of ∼50\\sim 50 kpc, driven into the hot atmosphere by an earlier episode of AGN activity. Top right: A four-band JWST/MIRI image (F560W, F770W, F1000W, and F1280W) captures the mid-infrared emission from gas and dust within the central 74×7474\\times 74 kpc of the cluster. The pink contour outlines the Hα\\alpha nebula shown on the left, dashed o",
+            "image_url": "https://arxiv.org/html/2612.29438v1/fig1_multiwavelength_overview.png"
+          },
+          {
+            "index": 2,
+            "caption": "Figure 2: Rest-frame JWST spectra of the A2597 BCG. Top and middle: NIRSpec G235H/F170LP and MIRI/MRS spectra extracted from the 2.′′312\\aas@@fstack{\\prime\\prime}31-radius total aperture (Figure 3). Labels identify lines detected at S/N >3>3: pure rotational H2H_{2} in teal, ro-vibrational 1–0, 2–1, and 3–2 H2H_{2} in blue, orange, and purple, respectively, and all other lines in black. The gray region marks the NIRSpec detector gap, and the dotted horizontal line marks the peak NIRSpec flux density for comparison with MRS. Bottom: MRS spectrum of the 0.′′800\\aas@@fstack{\\prime\\prime}80-radius nuclear aperture after subtracting the stellar and thermal dust continua and emission lines, revealing the polycyclic aromatic hydrocarbon (PAH) bands. Colored and gray profiles mark prominent and le",
+            "image_url": "https://arxiv.org/html/2612.29438v1/fig2_jwst_spectra_and_pah_fits.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    },
+    {
+      "arxiv_id": "2612.29401",
+      "version": 1,
+      "title": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
+      "authors": [
+        "Tariq Yasin",
+        "Matt J. Jarvis",
+        "Natalia Stylianou"
+      ],
+      "abstract": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering. Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required precision and accuracy, but these often render the likelihood intractable. We therefore develop a catalogue-level simulation-based inference framework. We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift, and pass them through the survey mask. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number density, measured exactly as on the catalogue data. We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 < z < 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks. The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite galaxies are hosted, which the angular clustering and number density alone barely constrain. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method. The framework can be applied directly to the deep fields of Euclid and LSST.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-17T18:53:19Z",
+      "updated": "2026-12-17T18:53:19Z",
+      "abs_url": "https://arxiv.org/abs/2612.29401v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29401v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors develop a catalogue-level simulation-based inference framework to infer halo occupation distribution (HOD) parameters from deep photometric surveys. Mock galaxies are populated in N-body lightcones, assigned photometric-redshift bins, passed through survey masks, and summarized with angular two-point functions, projected k-nearest-neighbour distributions, and number density; a neural posterior estimator then recovers HOD posteriors. Applied to COSMOS and XMM-LSS over 0.25<z<1.5, adding kNN statistics shrinks posterior volume by a median factor of 3.6 in joint fits, especially constraining satellite-hosting thresholds.",
+      "impact_score": 7,
+      "impact_note": "A solid, survey-ready methodological advance for Euclid/LSST-era cosmology that improves galaxy-halo inference, though it is not a field-defining breakthrough.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "Deep photometric fields COSMOS (UltraVISTA, ~1.5 deg x 1.2 deg, effective ~1.7 deg^2) and XMM-LSS (VIDEO footprint, effective ~4.3 deg^2); 16 cells (4 redshift bins 0.25<z<0.50, 0.50<z<0.75, 0.75<z<1.00, 1.00<z<1.50 x stellar-mass thresholds log10(M*/Msun)=9.5 to 11.0), with hybrid LePhare+GPz photo-z PDFs (>98% hybrid) and observed stellar masses; mocks from Uchuu lightcones (single 2 h^-1 Gpc realisation, cosmology fixed, haloes only above M200c=1e11 h^-1 Msun).",
+        "method_and_assumptions": "Catalogue-level simulation-based inference: populate N-body lightcones with an effective HOD, assign mock galaxies to observed photo-z bins via the population scatter between true and photometric redshifts, apply the survey mask, and measure angular w(theta), projected kNN distributions and number density exactly as on data. A masked autoregressive-flow neural posterior estimator (sbi, ensemble of 20 flows, logit-transformed priors) learns q(theta|x); fits are done per field and jointly. Key assumptions: fixed Uchuu cosmology, NFW-like satellites with host concentration, calibrated photo-z PDFs, observed-stellar-mass selection (not intrinsic-mass HOD), and a single lightcone realisation.",
+        "key_results": "Adding kNN statistics shrinks posterior volume in all fits, median factor 3.6 in joint-survey fits (consistent with mocks). Shared-fit log10 Mmin rises monotonically with stellar-mass threshold: 11.40 at log10 M*>9.5 to 12.68 at log10 M*>11.0, measured to 0.04-0.09 dex (68% half-width); log10 M1 tracks log10 Mmin with median offset 0.8-1.1 dex; satellite slope alpha medians 0.93-1.24 (below unity in 5 cells at 0.50<z<1.00 where kNN pins the satellite cut-off M0); characteristic masses agree with S26 to 0.06 dex rms. Separate-field posteriors agree within combined 68% uncertainty in 8/16 cells and within 2.85x in all cells; shared fits narrow log10 M1 and alpha by ~1/sqrt(2). Posterior-predictive tests flag only 4.5% (shared) and 4.4% (individual) of fits; observed w(theta) sits ~0.8 sigma above prediction in 0.75<z<1.00.",
+        "caveats": "Photo-z transfer function assumes calibrated population PDFs (spectroscopic subsets mildly over-confident: 55%/52% central-68% coverage); broader transfer would dilute w(theta) and raise inferred log10 Mmin. Observed-mass selection leaks below-threshold galaxies (~4-15% at 0.50<z<0.75, rising with threshold), so fitted occupations are not intrinsic-mass HODs. Fixed cosmology and single-realisation lightcones limit mass inference; Uchuu lacks haloes below 1e11 h^-1 Msun, restricting thresholds to log10 M*>=9.5; NFW satellite profile and baryonic feedback are unmodelled; sigma_log M is poorly constrained and truncated by the prior bound 0.65 in low-z cells; misfit at large kNN separations in one high-z/high-mass cell.",
+        "relevance": "Provides a reusable catalogue-level SBI framework for HOD inference in deep photometric surveys, showing that projected kNN statistics add real information on satellite parameters (especially the satellite cut-off mass M0) that clustering and number density alone leave broad, with direct applicability to Euclid and LSST deep fields; useful for cluster/galaxy-halo connection work and as a systematic check on conventional HOD analyses.",
+        "code_links": [
+          "https://github.com/tariqyasin/galhalo-sbi"
+        ],
+        "tool_calls_used": 5,
+        "figure_insights": "Figure 1 shows the masked COSMOS (left) and XMM-LSS (right) footprints with bright-star/edge holes, observed galaxies (teal) and one mock realisation (gold) in the 0.75<z<1.00, log10 M*>10.5 cell; counts are COSMOS observed 5,866 vs mock 5,283 and XMM-LSS observed 12,169 vs mock 13,424, i.e. mocks broadly reproduce the observed spatial density and mask geometry.",
+        "figures": [
+          {
+            "index": 1,
+            "caption": "Figure 1: The COSMOS (left) and XMM–LSS (right) footprints after masking (grey, with bright-star and edge holes in white), with the observed galaxies (teal) and one mock realisation (gold) in the cell 0.75<z<1.000.75<z<1.00, log10⁡M⋆>10.5\\log_{10}M_{\\star}>10.5, and their counts. The mock uses one Uchuu lightcone, one realisation of the HOD at a representative point of the shared-HOD posterior and one draw of the observed redshift.",
+            "image_url": "https://arxiv.org/html/2612.29401v1/cosmos_xmm_mask_data_mock.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    },
+    {
+      "arxiv_id": "2612.29185",
+      "version": 1,
+      "title": "Alignments in the emptiest regions of the universe: intrinsic alignments of galaxies around voids in the $\\texttt{FLAMINGO}$ simulations",
+      "authors": [
+        "A. Herle",
+        "P. Vielzeuf",
+        "N. E. Chisari",
+        "H. Hoekstra"
+      ],
+      "abstract": "Voids are the most underdense regions of the universe, and their statistics can be probed using weak gravitational lensing. This makes voids an interesting probe for cosmology, because they are thought to be less susceptible to baryonic and non-linear effects than other late-time cosmological probes. However, galaxies align with respect to void centres, analogous to intrinsic alignments (IA) around overdensities. Previous work has shown that IA can bias void statistics, such as the void abundance, at the 15 per cent level, thus necessitating a better understanding of this signal using simulations. We select a void and Luminous Red Galaxy (LRG) sample from the $\\texttt{FLAMINGO}$ simulations, and present the first measurement of the void-galaxy alignment signal in hydrodynamical simulations. We model this signal to place constraints on the void-galaxy alignment amplitude, $A_{\\mathrm{v}}$, and the void bias, $b_{\\mathrm{v}}$, as a function of void radius, $R_{\\mathrm{v}}$. We find that $b_{\\mathrm{v}}$ decreases with increasing $R_{\\mathrm{v}}$, with $b_{\\mathrm{v}}$ becoming negative around $R_{\\mathrm{v}} \\sim 20 \\ h^{-1}\\mathrm{Mpc}$, consistent with previous gravity-only simulation results. Additionally, we find that $A_{\\mathrm{v}}$ decreases only mildly with $R_{\\mathrm{v}}$, and that using the same alignment amplitude for galaxies inside and outside voids is sufficient to describe the signal. We also show, for the first time, the variation of $A_{\\mathrm{v}}$ and $b_{\\mathrm{v}}$ with baryonic feedback, finding negligible impact. Our results indicate that potential joint modelling of the void-galaxy alignment signal with void statistics could provide a path towards mitigating this bias.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-17T17:18:49Z",
+      "updated": "2026-12-17T17:18:49Z",
+      "abs_url": "https://arxiv.org/abs/2612.29185v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29185v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors measure void-galaxy intrinsic alignments in FLAMINGO hydrodynamical simulations, modeling the alignment amplitude A_v and void bias b_v as functions of void radius. They find b_v decreases with R_v and turns negative near ~20 h^-1 Mpc, while A_v varies only mildly and can be treated as uniform inside and outside voids; baryonic feedback has negligible impact. The results suggest joint modeling of void-galaxy alignments with void statistics could mitigate alignment biases in cosmological void probes.",
+      "impact_score": 7,
+      "impact_note": "First hydrodynamical measurement of void-galaxy alignment with practical constraints on A_v and b_v, directly relevant to reducing biases in void cosmology, though it is a focused simulation study rather than a field-wide breakthrough.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "FLAMINGO hydrodynamical simulations (SWIFT code), fiducial cosmology (h=0.681, Omega_m=0.306, sigma8=0.807, sum m_nu c^2=0.06 eV), m_CDM=5.65e9 Msun; 2.8 Gpc box (fiducial feedback, fiducial resolution) for the main sample plus 1 Gpc boxes varying baryonic feedback (thermal/jet AGN, fgas/M* shifts); redshift 0; FoF/HBT-HERONS haloes, LRG-like tracer galaxies, void catalogue with R_v>2.5 d_NN cut; 2.8 Gpc sample split into 6 R_v bins, 1 Gpc into 3 bins.",
+        "method_and_assumptions": "Measures projected void-galaxy alignment signal w_v+^I as function of projected separation r_p; models it via ISR (intrinsic alignment) plus LSR (lensing/magnification) contributions; void-matter profile Delta_v from cross-correlation estimator (Eqn. 17) with Savitzky-Golay smoothing (window 15); jack-knife patching for covariance; fits A_v and b_v per R_v bin; assumes b_v constant within each bin, same A_v inside/outside voids, and negligible redshift evolution (z=0 only).",
+        "key_results": "b_v decreases with increasing R_v and becomes negative around R_v ~ 20 h^-1 Mpc, consistent with gravity-only results (Hamaus et al. 2014); A_v decreases only mildly with R_v; using a single A_v for galaxies inside and outside voids is sufficient; baryonic feedback variations (1 Gpc) produce negligible impact on A_v and b_v; strong supernova mode (M*-sigma) shows slightly more pronounced peak/trough in w_v+^I; reduced chi-squared values reasonable with window length 15.",
+        "caveats": "Only z=0; 1 Gpc feedback-variation sample has fewer voids and coarser binning; void-matter profile is noisy and smoothing-dependent (window choice affects fits); b_v assumed constant per bin; alignment amplitude degeneracies with void bias; gravity-only literature comparison is approximate; no direct observational calibration of LRG sample.",
+        "relevance": "Directly relevant to galaxy-cluster/void cosmology: quantifies the intrinsic-alignment bias on void statistics (~15% level) and provides a reusable hydrodynamical measurement of A_v(R_v) and b_v(R_v), showing baryonic feedback is negligible—useful for joint void-statistics + alignment modelling to mitigate bias in void-based cosmological constraints.",
+        "code_links": [
+          "https://github.com/elizabethjg/IACorr",
+          "https://github.com/DavidNavarroG/IATheory"
+        ],
+        "tool_calls_used": 4,
+        "figure_insights": "No inspect_figure tool available; captions indicate Fig. 4 shows negative ISR signal transitioning to positive beyond R_v with 1-sigma model bands and residual panels; Fig. 5 shows feedback-mode differences (M*-sigma slightly stronger peak/trough); Fig. 6 shows A_v and b_v vs R_v; Fig. 7 shows contour comparison of A_v from w_g+ fit (30-100 Mpc) vs per-bin A_v, giving comparable values.",
+        "figures": [],
+        "figures_inspected": 0
+      }
+    },
+    {
+      "arxiv_id": "2612.26889",
+      "version": 2,
+      "title": "ADELINE simulations. I. The impact of dark energy on the properties of massive galaxy clusters",
+      "authors": [
+        "Félix Tornatore",
+        "Pier-Stefano Corasaniti",
+        "Amandine M. C. Le Brun",
+        "Yohan Dubois"
+      ],
+      "abstract": "We introduce the ADELINE simulations: high-resolution zoom-in hydrodynamical simulations of 9 massive galaxy clusters evolved in a $Λ$CDM and two $w$CDM dark energy models with constant equation of state, $w=-0.8$ (quintessence) and $w=-1.2$ (phantom). Using phase-matched initial conditions, cosmological parameters fixed to the Planck-2018 best-fit values, and consistent baryonic physics, including AGN feedback, we investigate the impact of dark energy on cluster formation, internal structure, and global properties from $z=3$ to the present. Quintessence and phantom cosmologies lead to earlier and later mass assembly, respectively, causing differences in DM, stellar and gas mass distributions, largest at high redshift. These reflect the different initial fluctuation amplitudes required to match the same present-day $σ_8$. Although the differences decrease towards the present, they do not vanish, indicating that non-linear structure formation retains a memory of the cosmological growth history, especially in cluster inner regions. The baryonic response is more complex: a coupling between AGN feedback and dark energy modelling strongly amplifies stellar mass differences in certain systems. The intracluster medium's thermodynamic properties, especially pressure and temperature distributions, also retain dark energy signatures. Variations in $w$ significantly affect the mean Compton-Y parameter and X-ray luminosity at high redshift, but more modestly at low $z$. The $Y_{500}$-$M_{500}$ relation is remarkably stable across cosmologies, with small differences at low masses, whereas the $L_{X,500}$-$M_{500}$ relation exhibits a stronger, though still weak, dependence on $w$. Our results highlight the redshift- and observable-dependent impact of dark energy on galaxy clusters and the importance of accounting for baryonic physics when interpreting these signatures.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-16T16:23:09Z",
+      "updated": "2026-12-17T16:51:44Z",
+      "abs_url": "https://arxiv.org/abs/2612.26889v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.26889v2",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "galaxy clusters"
+      ],
+      "summary": "The ADELINE simulations present high-resolution zoom-in hydrodynamical models of 9 massive galaxy clusters evolved in ΛCDM and two constant-w dark energy models (w=-0.8 and w=-1.2), with Planck-2018 parameters and consistent baryonic physics including AGN feedback. They show that dark energy changes cluster mass assembly timing and leaves redshift-dependent imprints on dark matter, stellar, gas, and intracluster-medium properties, with baryonic feedback amplifying stellar-mass differences in some systems. Observable relations such as Y500-M500 are relatively stable, while X-ray luminosity and high-redshift Compton-Y show stronger w-dependence.",
+      "impact_score": 7,
+      "impact_note": "A timely, systematic cluster-scale simulation study directly relevant to dark-energy constraints, though its main value is nuanced systematics rather than a single new breakthrough.",
+      "review": {
+        "source": "arxiv-latex",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "ADELINE suite: 9 massive galaxy clusters (M200>1e15 Msun, relaxed, LMM at z>1 plus two quiescent systems), each simulated in 3 cosmologies (LambdaCDM, w=-0.8 quintessence, w=-1.2 phantom) = 27 zoom-in hydrodynamical runs; 1 h^-1 Gpc^3 DMO mother (1024^3, m_p=1e11 Msun/h) per model, rockstar haloes, 151 snapshots per run from z=3 to z=0; Planck-2018 parameters, phase-matched initial conditions.",
+        "method_and_assumptions": "Zoom-in hydrodynamical simulations with consistent baryonic physics (cooling, star formation, stellar feedback, chemical evolution, AGN feedback) and fixed Planck-2018 cosmological parameters; dark energy varied via constant w with same present-day sigma8 (initial fluctuation amplitudes adjusted); clusters selected by M200 and relaxation (>2 dynamical times since LMM, 3:1 major-merger definition); phase-matched initial conditions so counterparts share the same realization; cluster finder and global properties measured over z=0-3.",
+        "key_results": "Average M200 is ~+25% (quintessence) and ~-25% (phantom) vs LambdaCDM at high z, converging to ~+3% and ~-2.5% at z=0. Quintessence assembles earlier, phantom later; residual non-linear memory persists at z=0. Mean Compton-Y: +50% (quintessence) and -25% (phantom) at high z, only few percent at low z. Y500-M500 relation remarkably stable: amplitude slightly higher for w=-0.8, lower for w=-1.2, slopes slightly shallower/steeper; fixed-mass Y500 differs by ~3% (quintessence) and ~-2% (phantom) for M500=[4e13,1e14] Msun, converging for M500>1e15 Msun. L_X,500-M500 shows stronger w dependence. AGN feedback couples with dark energy, amplifying stellar-mass differences in some systems; ICM pressure/temperature retain DE signatures.",
+        "caveats": "Small sample (9 clusters) and selection on relaxation/LMM; phase-matched same initial realization limits statistical independence; baryonic/AGN feedback strongly modulates stellar and gas responses and is model-dependent; high-z differences are large but low-z residuals are small and may be within scatter; no code/data links provided; results are simulation-based, not observational.",
+        "relevance": "Directly relevant to cluster cosmology: quantifies redshift- and observable-dependent dark-energy signatures in cluster mass assembly, ICM thermodynamics, SZ and X-ray scaling relations, showing that Y500-M500 is robust while L_X and high-z observables retain w-dependent signals—useful for interpreting cluster cosmology and baryonic-systematics in DE constraints.",
+        "code_links": [],
+        "tool_calls_used": 6,
+        "figure_insights": "No figures inspected (inspect_figure not used); captions indicate M200 and Y500 redshift curves with 1-sigma scatter bands, merger-time shifts, and Y500-M500 scaling-relation comparisons, consistent with the quantitative trends above.",
+        "figures": [],
+        "figures_inspected": 0
+      }
+    },
+    {
+      "arxiv_id": "2612.27730",
+      "version": 1,
+      "title": "Simulation-Based Inference for Line Intensity Mapping: From Summary Statistics to Field-Level Analysis",
+      "authors": [
+        "Anirban Roy",
+        "Matthew Ho",
+        "Anthony R. Pullen",
+        "Rachel S. Somerville"
+      ],
+      "abstract": "Line intensity mapping (LIM) probes galaxy formation and large-scale structure through the collective, unresolved emission from spectral lines. Non-Gaussian intensity maps contain information beyond that captured by standard summary statistics. In this paper, we introduce LIMference, an end-to-end simulation-based inference pipeline for LIM summary statistics and maps based on neural posterior estimation. In a proof-of-concept application, we consider 8000 two-dimensional [CII] intensity maps at $z\\simeq 3.4$ with Gaussian instrumental noise to jointly infer cosmological parameters $(σ_8,Ω_m)$ and astrophysical parameters $(a_{\\rm off},b_{\\rm off})$, which respectively control the normalization and slope of the star formation rate--line luminosity relation. We compare five analyses across five train/test splits, which are the power spectrum, the pixel-intensity probability distribution function (PDF), their combination, a field-level convolutional network, and a field-level residual network (ResNet). We find that field-level inference using the ResNet lowers the mean absolute error of the posterior means by $36\\%$ relative to the combined summaries and reduces the error on $σ_8$ by a factor of two, while the combined summaries yield slightly lower errors on $Ω_m$. Parameter-wise diagnostics nevertheless reveal persistent posterior miscalibration in $b_{\\rm off}$. Future work will extend this framework to more physically motivated models of galaxy formation to jointly constrain cosmology and the physical processes governing galaxy evolution with LIM observations.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-17T01:25:57Z",
+      "updated": "2026-12-17T01:25:57Z",
+      "abs_url": "https://arxiv.org/abs/2612.27730v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27730v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors introduce LIMference, an end-to-end simulation-based inference pipeline using neural posterior estimation for line intensity mapping. Applied to 8000 two-dimensional [CII] maps at z~3.4, they compare power spectrum, pixel-intensity PDF, their combination, and field-level CNN/ResNet analyses, finding that ResNet field-level inference reduces mean absolute error on posterior means by 36% versus combined summaries and halves the sigma_8 error, though b_off remains miscalibrated.",
+      "impact_score": 7,
+      "impact_note": "A timely, methodologically solid cosmology contribution that advances field-level LIM inference and joint cosmology/astrophysics constraints, though it is proof-of-concept rather than a landmark result.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "Mock 2D [CII] line-intensity maps at z~3.4 from ~8000 FastPM approximate N-body simulations in a (80 Mpc/h)^3 comoving box, N_grid=512, cell ~0.156 Mpc/h, DM particle mass ~3.4e8 Msun/h, FoF b=0.2, halos M>=1e10 Msun/h; Behroozi19 SFR prescription via LIMpy, flat-sky projection, Gaussian pixel noise (sigma_pix=1.5e4 Jy sr^-1 in example; 1200 Jy sr^-1 reference), 4D parameter model (sigma8, Omega_m, a_off, b_off), five train/test splits.",
+        "method_and_assumptions": "End-to-end simulation-based inference (LIMference) using neural posterior estimation; compares power spectrum, pixel-intensity PDF, PS+PDF, field-level V-CNN, and field-level ResNet; scalar temperature calibration; validation via TARP and SBC; assumes FastPM halo catalogs, Behroozi19 SFR/line-luminosity prescription, flat-sky projection, Gaussian instrumental noise, and fixed forward model (no direct high-res N-body validation).",
+        "key_results": "Field-level ResNet gives lowest aggregate posterior-mean MAE across five seeds: sigma8 MAE 0.086 vs 0.173 for PS+PDF; a_off 0.272 vs 0.462; b_off 0.190 vs 0.274; PS+PDF slightly better for Omega_m. ResNet 95% credible-interval empirical coverage 0.951+/-0.016 (68%: 0.709+/-0.036, slightly conservative), mean TARP residual consistent with zero; PS+PDF undercovers at 95% (0.915+/-0.024). ResNet reduces sigma8 error by factor ~2 vs combined summaries; SBC reveals persistent b_off miscalibration despite global TARP calibration.",
+        "caveats": "FastPM/Behroozi19 forward model is a proof-of-concept, not validated against high-resolution N-body or real observations; limited effective receptive field may hurt Omega_m recovery; PS+PDF remains competitive for Omega_m; b_off posterior miscalibration persists; summary-statistic undercoverage; results depend on train/test split and limited simulation bank; no direct galaxy-formation physics beyond parametric SFR/luminosity relation.",
+        "relevance": "Directly relevant to galaxy clusters/cosmology via LIM as a probe of large-scale structure: shows field-level SBI can extract more cosmological/astrophysical information than compressed PS/PDF summaries, with concrete MAE gains for sigma8 and astrophysical parameters, while flagging calibration limits that matter for using LIM to jointly constrain cosmology and galaxy evolution.",
+        "code_links": [
+          "https://github.com/sbi-dev/sbi"
+        ],
+        "tool_calls_used": 6,
+        "figure_insights": "Figure 6 (true vs predicted posterior means, pooled over five seeds): most points follow the one-to-one dashed line, but lower-tertile a_off points cluster near the prior mean / flatten around posterior mean ~5 for a_off (and correspondingly scattered sigma8/Omega_m/b_off), indicating regression-to-the-mean and residual miscalibration in the astrophysical sector; upper/middle tertiles track the diagonal closely.",
+        "figures": [
+          {
+            "index": 3,
+            "caption": "Figure 6: Conditional true-versus-predicted parameter relations for the field-level ResNet, pooled across all five seeds. The colors indicate the lower, middle, and upper tertiles of the conditioning parameters. Most realizations follow the one-to-one line, except those in the lower tertile of aoffa_{\\rm off}, which cluster near the prior mean.",
+            "image_url": "https://arxiv.org/html/2612.27730v1/conditional_predicted.png"
+          },
+          {
+            "index": 1,
+            "caption": "Figure 1: Response of the LIM one-point and two-point statistics to variations in selected parameters of interest. The top row shows the pixel-intensity PDF of the 2D intensity maps, while the bottom row shows the corresponding power spectrum, for realizations with varying σ8\\sigma_{8}, Ωm\\Omega_{m}, aoffa_{\\rm off}, and boffb_{\\rm off}, as indicated by the color bars. The black dashed curve in each panel shows the corresponding statistic for noise alone with σpix=1200​Jy​sr−1\\sigma_{\\rm pix}=1200\\,\\mathrm{Jy\\,sr^{-1}}, for reference. Each of these parameters can be varied, leading to changes in the shape of the intensity PDF and changes in the amplitude and scale-dependence of the power spectrum. Each parameter has a distinct response, and these differences in sensitivity suggest that we ",
+            "image_url": "https://arxiv.org/html/2612.27730v1/parameter_response_4params.png"
+          },
+          {
+            "index": 2,
+            "caption": "Figure 2: Example line-intensity maps for a simulation close to the fiducial parameter choice. The left panel shows the underlying LIM signal, while the right panel shows the same realization after adding Gaussian noise with amplitude σpix=1.5×104​Jy​sr−1\\sigma_{\\rm pix}=1.5\\times 10^{4}\\,\\mathrm{Jy\\,sr^{-1}}. The noise in this example demonstrates how the signal from the field can be swamped by instrumental noise, underscoring the importance of having an inference method that is robust to low signal-to-noise ratio.",
+            "image_url": "https://arxiv.org/html/2612.27730v1/lim_map_with_noise.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    },
+    {
+      "arxiv_id": "2612.28219",
+      "version": 1,
+      "title": "Streaming ChaNGa Simulation Output to VisIVO and ParaView: Costs and Benefits of an In-situ Pipeline",
+      "authors": [
+        "Nicola Tuccari",
+        "Eva Sciacca",
+        "Yolanda Becerra",
+        "Enric Sosa Cintero"
+      ],
+      "abstract": "Modern Astronomy & Cosmology (A&C) simulations generate increasingly large volumes of data, which challenge traditional workflows in which simulation output is first written to storage and analyzed afterwards. In-situ and in-transit approaches offer an alternative: data are analyzed and visualized while the simulation is still running, reducing the dependence on intermediate storage. In this work, we extend our previous integration of the Hecuba framework with the VisIVO and ParaView visualization tools. Hecuba's C++ API now provides full streaming support through Apache Kafka, allowing simulation data to be transferred directly to visualization applications. We updated the VisIVO integration to retrieve streamed data directly into memory, so that users can define visualization pipelines with the VisIVO Library, and we evaluated the ParaView plugin for interactive visualization of data received through Hecuba on larger datasets. Preliminary experiments on MareNostrum 5 with datasets of up to 150 million particles show that streaming reduces data-access time by up to 36.4% for VisIVO and by about 81% for ParaView with respect to file-based access. In our experiments the producer reads the data from a Tipsy file, a cost that would not be present in a production run where the simulation itself produces the data.",
+      "primary_category": "astro-ph.IM",
+      "categories": [
+        "astro-ph.IM",
+        "cs.DC"
+      ],
+      "published": "2026-12-17T09:01:55Z",
+      "updated": "2026-12-17T09:01:55Z",
+      "abs_url": "https://arxiv.org/abs/2612.28219v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28219v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors extend the Hecuba framework to stream ChaNGa simulation output through Apache Kafka directly into VisIVO and ParaView, avoiding intermediate file-based storage. VisIVO now retrieves streamed data into memory for pipeline-based visualization, while the ParaView plugin supports interactive exploration of larger datasets. Preliminary MareNostrum 5 experiments on up to 150 million particles show data-access time reductions of up to 36.4% for VisIVO and about 81% for ParaView versus file-based access.",
+      "impact_score": 6,
+      "impact_note": "A practical, workflow-relevant advance for large cosmological simulations, but it is an infrastructure/tooling improvement rather than a new physical result or landmark method.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "ChaNGa cosmological N-body simulation test data (dark-matter-only Tipsy files, no gas/star particles), generated with ChaNGa test-data tools; three sizes: 50M, 100M, and 150M particles (1.8, 3.6, and 5.4 GB). Experiments on MareNostrum 5 (Barcelona Supercomputing Center), single GPP node (2x Intel Xeon Platinum 8480+, 112 cores, 256 GB DDR5), Hecuba v2.1.3, Apache Cassandra v4.0, Apache Kafka v2.13; each measurement repeated 10 times and averaged.",
+        "method_and_assumptions": "In-situ/in-transit streaming pipeline: a producer reads Tipsy files and publishes particle data through Hecuba's C++ API over Apache Kafka; VisIVO Importer consumes Hecuba StorageNumpy objects into in-memory tables (Points viewer), and a ParaView plugin consumes the same streams for interactive visualization. Data is also persisted in Cassandra. Baselines: VisIVO file-based importer reads Tipsy and writes a VBT file on the parallel filesystem; ParaView file-based path reads Tipsy and converts to NumPy arrays. Assumptions: single-node deployment, producer reads from disk (not from a live simulation), in-memory streaming path avoids VBT write but increases memory use, gains measured on consumer side only.",
+        "key_results": "VisIVO: streaming reduces import time by 34.7% on average, up to 36.4% at 100M particles, roughly constant as dataset grows (50-150M). ParaView: Hecuba streaming gives ~81% average performance gain over file-based reading (larger gain because file-based path includes Tipsy-to-NumPy conversion overhead). Streaming and persistence overhead (Cassandra + Kafka) not noticeable in experiments.",
+        "caveats": "Gains are consumer-side only; the producer still reads Tipsy from disk, so end-to-end I/O reduction is not demonstrated (production ChaNGa producer would remove this cost). VisIVO streaming keeps the full snapshot in memory, limiting max dataset size and adding buffer/copy overhead; file-based baseline also writes VBT, an intended advantage that inflates the measured gain. Single-node setup, small test datasets (50-150M particles), synthetic test-data files, no multi-node or production-scale validation, no end-to-end ChaNGa integration yet, and no quantification of Hecuba overhead vs. no-Hecuba baseline.",
+        "relevance": "Directly relevant to galaxy-cluster/cosmology simulation workflows: demonstrates a reusable in-situ streaming path (Hecuba + Kafka -> VisIVO/ParaView) that could reduce I/O bottlenecks for large ChaNGa N-body outputs, with concrete 36.4% (VisIVO) and ~81% (ParaView) consumer-side speedups. Useful as a methodological/infrastructure reference, but not yet a validated production cosmology pipeline.",
+        "code_links": [
+          "https://github.com/N-BodyShop/changa",
+          "https://github.com/bsc-dd/hecuba",
+          "https://github.com/VisIVOLab/VisIVOServer"
+        ],
+        "tool_calls_used": 4,
+        "figure_insights": "No figures inspected (no figure-inspection tool available); captions only: Figure 1 Hecuba architecture with Object Mapper for Cassandra (offline/online ChaNGa analysis), Figure 2 VisIVO Server pipeline (three main modules), Figure 3 ParaView window with Hecuba plugin for in-situ analysis. Tables 1 and 2 report the VisIVO and ParaView timing comparisons described above.",
+        "figures": [
+          {
+            "index": 1,
+            "caption": "Figure 1: Hecuba architecture implementing an Object Mapper for Apache Cassandra supporting both off-line and on-line ChaNGa data analysis.",
+            "image_url": "https://arxiv.org/html/2612.28219v1/hecuba.png"
+          },
+          {
+            "index": 2,
+            "caption": "Figure 2: Typical visualization pipeline of VisIVO Server consisting of the application of the three main modules.",
+            "image_url": "https://arxiv.org/html/2612.28219v1/visivo-wf.png"
+          },
+          {
+            "index": 3,
+            "caption": "Figure 3: ParaView application window with the plugin with Hecuba integrated that supports in situ analysis.",
+            "image_url": "https://arxiv.org/html/2612.28219v1/hecuba-plugin.png"
+          }
+        ],
+        "figures_inspected": 0
+      }
+    },
+    {
+      "arxiv_id": "2612.28183",
+      "version": 1,
+      "title": "Effects of Different DESI DR2 BAO Tracers on the Equation-of-State of Dark Energy",
+      "authors": [
+        "Kai-Lin Qin",
+        "Hai-Nan Lin"
+      ],
+      "abstract": "We investigate the impact of baryon acoustic oscillation (BAO) tracers from the Dark Energy Spectroscopic Instrument Data Release 2 (DESI DR2) on dark energy. We combine individual, leave-one-out, and multi-tracer BAO configurations with Type~Ia supernovae (DESY5 and Union3). To break parameter degeneracies, we also incorporate a \\textit{Planck} cosmic microwave background (CMB) acoustic scale prior $θ$ and a Big Bang Nucleosynthesis (BBN) prior, and quantify departures from the standard $Λ$CDM cosmology under both the $w$CDM model and the Chevallier--Polarski--Linder (CPL) parameterization. We find that departures from $w=-1$ in the $w$CDM model are primarily driven by LRG2 and $\\mathrm{Ly}α$, whereas the preference for dynamical dark energy ($w_a<0$) in the CPL parameterization is mainly driven by LRG3+ELG1, ELG2, and QSO. In addition, the choice of supernova sample can significantly affect the results: for any combination, DESY5 shows a greater deviation from $Λ$CDM than Union3. These findings reveal that the BAO tracers dominating departures from $Λ$CDM are model dependent, underscoring the importance of tracer selection when testing dark energy and providing key guidance for future DESI analyses.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-17T08:36:05Z",
+      "updated": "2026-12-17T08:36:05Z",
+      "abs_url": "https://arxiv.org/abs/2612.28183v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28183v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors test how different DESI DR2 BAO tracers (LRG2/LRG3, ELG1/ELG2, Ly-alpha, QSO) affect dark-energy constraints when combined with DESY5/Union3 supernovae and Planck/BBN priors. They find tracer-dependent departures from w=-1 in wCDM and CPL preferences for dynamical dark energy, with DESY5 generally showing stronger deviations than Union3. The work emphasizes tracer selection and supernova-sample dependence for future DESI dark-energy tests.",
+      "impact_score": 6,
+      "impact_note": "A focused, methodologically useful cosmology analysis that clarifies systematic tracer/sample dependence rather than introducing a new method or landmark result.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "DESI DR2 BAO (7 tracers, 0.1<z<4.2: BGS z_eff~0.295, LRG1 ~0.510, LRG2 ~0.706, LRG3+ELG1 ~0.934, ELG2 ~1.321, QSO ~1.484, Ly-alpha ~2.330) combined with DESY5 (1635 high-z + 194 low-z SNe, 0.1<z<1.13) and Union3 (2087 SNe, 0.010<z<2.26), plus Planck 2018 theta_s prior (100 theta_s = 1.04090 +/- 0.00031) and BBN prior (Omega_b h^2 = 0.02218 +/- 0.00055), sum m_nu fixed to 0.06 eV.",
+        "method_and_assumptions": "MCMC (Cobaya) sampling of wCDM and CPL (w0-wa) cosmologies with flat priors on w0 in [-3,1], wa in [-5,5], Omega_c h^2 in [0.001,0.99], H0 in [20,100] km/s/Mpc, ns in [0.8,1.2], ln(1e10 As) in [1.61,3.91]; Gaussian priors only on theta_s and Omega_b h^2. Departures from LambdaCDM quantified via empirical sigma-like metrics S_w and S_wa. Individual, leave-one-out, and multi-tracer BAO configurations.",
+        "key_results": "wCDM: 0BAO baseline gives w=-0.637+/-0.048 (DESY5, 7.57 sigma) and w=-0.604+/-0.066 (Union3, 5.98 sigma); LRG2 is the strongest individual tracer driver (S_w=3.05 DESY5, 1.27 Union3). CPL: 0BAO gives wa=-0.229+/-0.425 (DESY5) and -0.422+/-0.461 (Union3); strongest dynamical-DE signals from LRG3+ELG1 and ELG2 (S_wa=-2.97 DESY5, -2.41 Union3), then QSO (S_wa=-2.83/-2.37). DESY5 shows larger deviations than Union3 in all combinations. After excluding LRG1, LRG2, Ly-alpha, Union3 subsets align with LambdaCDM (S_w<~0.5) while DESY5 retains S_w~1.5-1.7. Ly-alpha subsets: BGS+Ly-alpha S_w=1.851, ELG2+Ly-alpha S_w=1.853 (DESY5).",
+        "caveats": "Results depend strongly on SNe compilation (DESY5 vs Union3) and on tracer selection; single-tracer analyses are degenerate and rely on external anchors; empirical S_w/S_wa metrics are approximate; Ly-alpha systematics (nonlinear BAO shift) included but its role is model-dependent; no full covariance/systematics beyond DESI DR2 BAO and SNe compilations; fixed sum m_nu=0.06 eV.",
+        "relevance": "Directly relevant to galaxy clusters/cosmology: quantifies which DESI DR2 BAO tracers drive apparent departures from LambdaCDM, showing tracer choice and SNe sample can change conclusions about dynamical dark energy; provides guidance for future DESI analyses and for interpreting BAO-SNe tensions.",
+        "code_links": [],
+        "tool_calls_used": 5,
+        "figure_insights": "No figures inspected (inspect_figure not available); trends described from text: Figure 1 shows w posteriors and S_w metric with LRG2 dominant; Figure 2 shows S_wa with LRG3+ELG1/ELG2/QSO dominant; Figure 5 radar charts show 0BAO largest deviation, LRG2 and Ly-alpha next, and leave-one-out drop in S_w when LRG2 omitted.",
+        "figures": [],
+        "figures_inspected": 0
+      }
+    }
+  ]
+}
