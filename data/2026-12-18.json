@@ -1,0 +1,306 @@
+{
+  "date_str": "2026-12-18",
+  "generated_at": "2026-12-21T10:57:50.724376Z",
+  "total_fetched": 5,
+  "categories": [
+    "astro-ph"
+  ],
+  "papers": [
+    {
+      "arxiv_id": "2612.31232",
+      "version": 1,
+      "title": "From galaxy to PDF shapes: Systematics in the joint weak lensing - galaxy clustering PDF",
+      "authors": [
+        "Lina Castiblanco",
+        "David Gebauer",
+        "Carolyn Mill",
+        "Cora Uhlemann",
+        "Oliver Friedrich"
+      ],
+      "abstract": "One-point statistics capture key non-Gaussian information from weak lensing, and their combination with galaxy clustering offers a powerful way to jointly constrain cosmology and galaxy bias. Realising this potential requires accurate modelling of systematic effects such as shape noise, mass-mapping reconstruction, intrinsic alignments and photometric redshift errors, which can otherwise bias the inferred cosmological parameters. We extend the theoretical model of the joint PDF of lensing convergence and galaxy density to include these systematics, together with multiplicative shear bias, and validate it against the CosmoGridV1 simulations at the few-percent level in the bulk of the distribution for a $15\\,$arcmin angular smoothing. The joint PDF responds distinctly to each systematic, which breaks degeneracies present in two-point statistics, in particular between $σ_8$, linear galaxy bias and multiplicative shear bias. In Fisher and DALI forecasts for a Stage-IV-like survey, marginalising over all systematic parameters, adding the mildly non-linear joint PDF to the tomographic $3\\times2$PCF tightens the constraints on $σ_8$ and $w_0$ by factors of $2.6$ and $1.9$, and increases the Figure of Merit by factors of $4.5$ for $\\{Ω_{\\rm m},σ_8,w_0\\}$ and $11.4$ for the full set of eight cosmological and systematic parameters. These gains are much larger than with fixed systematics, paving the way toward robust cosmological inference with next-generation data.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-18T17:57:52Z",
+      "updated": "2026-12-18T17:57:52Z",
+      "abs_url": "https://arxiv.org/abs/2612.31232v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31232v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The paper extends the theoretical model of the joint weak-lensing convergence and galaxy-density PDF to include shape noise, mass-mapping reconstruction, intrinsic alignments, photometric-redshift errors and multiplicative shear bias, validating it against CosmoGridV1 simulations at the few-percent level. It shows that the joint PDF responds distinctly to each systematic, breaking degeneracies among sigma_8, linear galaxy bias and shear bias, and that adding it to tomographic 3x2PCF tightens Stage-IV forecasts for sigma_8 and w_0 by factors of 2.6 and 1.9, with large Figure-of-Merit gains.",
+      "impact_score": 8,
+      "impact_note": "A directly relevant, simulation-validated methodological advance for Stage-IV cosmology that quantifies systematics and shows large robust gains over standard two-point statistics.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "CosmoGridV1 dark-matter-only NN-body suite (PkdGrav3): 200 fiducial-cosmology simulations, 832^3 particles, L_box=900 h^-1 Mpc, particle mass 9.08e10 h^-1 Msun, z=99->0, 69 HEALPix shells (Nside=2048), 0<z<3.5, shell thickness ~40/55/90 h^-1 Mpc at z=0/0.5/1.5; Stage-IV-like forecast with 4 lens and 5 source bins, 1600 realizations for covariance.",
+        "method_and_assumptions": "Analytic/semi-analytic model of the joint PDF P(delta_g, kappa_E) of photometric galaxy density contrast and convergence, extended with Kaiser-Squires reconstruction, shape noise, multiplicative shear bias, photometric-redshift shifts, intrinsic alignments (NLA), baryonic effects, quadratic bias and shot noise; validated against CosmoGridV1. Forecasts use Fisher matrix (Gaussian likelihood, parameter-independent covariance, Sellentin-Heavens correction) and DALI derivative-approximation likelihoods; joint PDF rebinned to 10x10 grid retaining central 95% (~2 sigma bulk); 3x2PCF uses log-spaced angular bins (xi+ 7 bins 26.2-214 arcmin, xi- 5 bins 52.4-214 arcmin, xi_gg 7 bins 18.6-150.6 arcmin, gamma_t 5 bins 37.2-150.6 arcmin). Key assumptions: fixed fiducial cosmology for validation, Gaussian likelihood/linear response for Fisher, central-bulk PDF only, Stage-IV survey geometry/redshift distributions.",
+        "key_results": "Theory matches CosmoGridV1 to ~1.3%, 2.6%, 4.5% and 5.1% within regions enclosing 12%, 34%, 68% and 95% of probability (KS reconstruction + shape noise); marginal PDFs <5% fractional error and conditional mean 1+<delta_g|kappa_E> recovered to <2%; IA agreement comparable. Fisher/DALI Stage-IV forecasts (marginalizing over systematics): adding joint PDF to tomographic 3x2PCF tightens sigma_8 by factor 2.6 and w0 by 1.9; Figure of Merit improves by 4.5 for {Omega_m,sigma_8,w0} and 11.4 for the full 8-parameter set; amplitude parameters {b1,sigma_8,m} improve by 1.7-2.8, {Omega_m,w0} by 1.4-1.9, mean redshift shifts by ~30%. Distinct PDF signatures: IA narrows convergence PDF and lowers lens-source correlation; source-z shift resembles Omega_m response; lens-z shift changes conditional-mean slope; shear bias rescales convergence and changes slope/cumulants without changing correlation coefficient.",
+        "caveats": "Validation is limited to the central ~95% bulk of the PDF (2-sigma), so tails are not trusted; Fisher assumes Gaussian likelihood and parameter-independent covariance (DALI used to check linearization); covariance from 1600 sims and Sellentin-Heavens correction; baryonic effects included but not fully validated; forecasts are fiducial/Stage-IV-like and depend on binning, angular scales and priors; joint PDF uses a single lens bin/non-tomographic source sample while 3x2PCF is tomographic, so gains may not transfer to fully tomographic PDF analyses; no code/data links provided.",
+        "relevance": "Directly relevant to galaxy-cluster/cosmology inference: provides a reusable, systematics-aware joint PDF statistic that breaks sigma_8-bias-shear-bias degeneracies and improves Stage-IV cosmological constraints (sigma_8 x2.6, w0 x1.9, FoM x4.5-11.4), useful for next-generation weak-lensing/clustering analyses and for quantifying systematics (IA, photo-z, shear bias) that otherwise bias cluster/cosmology parameters.",
+        "code_links": [],
+        "tool_calls_used": 6,
+        "figure_insights": "Figure 4 (joint PDF validation, theta=15 arcmin): 2D contours (68/34/95%) show theory vs simulation residuals mostly within a few percent, with red/blue residual patches (~+/-0.5 colorbar) concentrated at the tails/edges; marginal 1D curves and conditional mean are flat near zero residual across the bulk, with the largest deviations at the extremes of delta_g and kappa_E. Figure 9 (corner plot, tomographic 3x2PCF + joint PDF): dark-blue DALI and light-blue Fisher contours are much tighter than orange 3x2PCF-only contours for Omega_m, sigma_8, w0, b1, A_IA, Delta z_s, Delta z_g and m; Fisher and DALI agree closely, with orange 3x2PCF contours visibly broader and more elongated (e.g. sigma_8-w0 and Delta z_s-Delta z_g degeneracies).",
+        "figures": [
+          {
+            "index": 1,
+            "caption": "Figure 4: Joint PDF 𝒫⁡(δg,κ)\\mathcal{P}(\\delta_{g},\\kappa) validation. Comparison between the theoretical prediction and CosmoGridV1 measurements for the joint PDF 𝒫⁡(δg,κE)\\mathcal{P}(\\delta_{g},\\kappa_{E}) of the photometric galaxy density contrast δg\\delta_{g} in lens bin 2 and the non-tomographic KS-reconstructed noisy weak-lensing convergence κE\\kappa_{E}. The fields are smoothed with a top-hat aperture of 15​arcmin15\\,\\mathrm{arcmin}. (a): Joint PDF, with the theoretical prediction shown by orange contour lines and the simulation measurement represented by the blue colour map. The magenta line and points show the conditional mean ⟨δg|κE⟩\\langle\\delta_{g}|\\kappa_{E}\\rangle from theory and simulations, respectively. The model assumes linear galaxy bias and Poisson shot noise for the le",
+            "image_url": "https://arxiv.org/html/2612.31232v1/residual_Joint_PDFCosmoGrid_tomo2_z_bin_0_theta_15.0.png"
+          },
+          {
+            "index": 4,
+            "caption": "Figure 9: Constraints for the tomographic 3×2​PCF3\\times 2{\\rm PCF} analysis with θ∈[26.2,214]\\theta\\in[26.2,214]\\,arcmin, considering four lens redshift bins and five equipopulated source redshift bins, and for its combination with the joint PDF 𝒫⁡(δg,κE)\\mathcal{P}(\\delta_{g},\\kappa_{E}), evaluated for a smoothing scale of θ=15​arcmin\\theta=15\\,\\mathrm{arcmin}. We show the DALI posterior of the 3×2​PCF3\\times 2{\\rm PCF} (dash-dotted orange contours), the DALI posterior of the combination (solid dark blue contours, shaded) and the Fisher forecast for the combination (dashed light blue contours). The contours show the marginalised constraints on the cosmological and systematic parameters {Ωm,σ8,w0,b1,AIA,Δ​zs,Δ​zg,m}\\{\\Omega_{\\rm m},\\sigma_{8},w_{0},b_{1},A_{\\rm IA},\\Delta z_{s},\\Delta z_{",
+            "image_url": "https://arxiv.org/html/2612.31232v1/Fisher_DALI_Full_tomo_2_z_all_theta_15.0.png"
+          },
+          {
+            "index": 2,
+            "caption": "Figure 5: Derivatives of the joint PDF, 𝒫⁡(δg,κE)\\mathcal{P}(\\delta_{g},\\kappa_{E}), with respect to a shift in the mean of the source redshift distribution, Δ​zs\\Delta z_{s} (left), and of the lens redshift distribution, Δ​zg\\Delta z_{g} (right), for a smoothing scale of θ=15.0\\theta=15.0\\,arcmin. The colour bars show the value of the derivative. The conditional mean ⟨δg∣κE⟩\\langle\\delta_{g}\\mid\\kappa_{E}\\rangle is also shown for the fiducial model (solid line) and for the negative and positive shifts (dashed and dotted lines, respectively) used to compute the derivatives, Δ​zs=±0.06\\Delta z_{s}=\\pm 0.06 and Δ​zg=±0.03\\Delta z_{g}=\\pm 0.03.",
+            "image_url": "https://arxiv.org/html/2612.31232v1/Joint_PDF_derivative_tomo2_theta_15.0_dz_s-x4_no_binning.png"
+          }
+        ],
+        "figures_inspected": 2
+      }
+    },
+    {
+      "arxiv_id": "2612.29799",
+      "version": 1,
+      "title": "Bias-Controlled Difference Imaging for Undersampled Space-Based Observations",
+      "authors": [
+        "Lei Hu",
+        "Xiangchong Li",
+        "Masao Sako",
+        "W. M. Wood-Vasey",
+        "Lauren Aldoroty",
+        "Daniel Scolnic",
+        "Tianqing Zhang",
+        "Alan Junzhe Zhou",
+        "Cole Meldorf",
+        "Lifan Wang",
+        "Ming-Yang Zhuang",
+        "NASA Roman Supernova Project Infrastructure Team"
+      ],
+      "abstract": "Bias-controlled difference imaging for high-precision transient photometry, as required by supernova cosmology, is challenging in undersampled space-based observations. In this regime, subpixel-phase effects and aliasing break the assumptions of conventional difference imaging using convolutional PSF matching and resampling, introducing systematic photometric biases. We develop a scene-blind linear framework for bias-controlled difference imaging on native detector pixels without resampling. A latent static scene is represented in a finite Fourier basis on a shared plane, fitted across exposures, and rendered onto the science exposure for subtraction. The formulation accommodates arbitrary pointings, roll angles, field distortion, spatially and temporally varying effective PSFs, and transient-position uncertainty. The framework fits the static scene via a reference-only construction from transient-free exposures, enabling detection and photometry without a prior position, or a joint construction incorporating science exposures by projecting out the transient at a given position. It produces whitened difference images and transient flux measurements via covariance-aware linear photometry, all computed through an efficient matrix-free formulation. We implement it in the open-source package UNDULA and test it on a challenging supernova-host case in simulated, severely undersampled Roman WFI F106 observations. Both the reference-only construction with multiple references and the joint construction with one reference achieve flux biases within 0.1% with little S/N loss, whereas PSF-matched drizzle baselines show several-percent biases. We further apply it to real, severely undersampled JWST/NIRCam F090W observations, demonstrating clean native-pixel subtraction together with transient photometry. Our framework offers a practical route to precision transient photometry with Roman and JWST.",
+      "primary_category": "astro-ph.IM",
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-18T00:00:27Z",
+      "updated": "2026-12-18T00:00:27Z",
+      "abs_url": "https://arxiv.org/abs/2612.29799v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29799v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors develop a scene-blind linear difference-imaging framework for severely undersampled space-based transient photometry, fitting a latent static scene in a finite Fourier basis on native detector pixels without resampling. It handles arbitrary pointings, roll angles, distortion, spatially/temporally varying PSFs and transient-position uncertainty, and is implemented in the open-source UNDULA package. Tested on simulated Roman WFI F106 and real JWST/NIRCam F090W data, it achieves sub-0.1% flux biases versus several-percent biases for PSF-matched drizzle baselines.",
+      "impact_score": 8,
+      "impact_note": "A practical, open-source method directly targeting precision supernova cosmology with Roman/JWST, with demonstrated large bias reductions in realistic undersampled regimes.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "Simulated Roman WFI F106 sequence (High-Latitude Time-Domain Survey strategy): 17 visits (11 transient-free pilot/core visits, 6 core science epochs 12-17), injected Type Ia supernova near a compact host galaxy core, flux 1.56 µJy (mAB=23.42) at science epoch 13; real JADES program 1180 JWST/NIRCam F090W GOODS-South data (FWHM 0.033 arcsec, 1.07 native pixels), two transients (AT 2022aewf, SN 2023adto) plus five transient-free compact sources.",
+        "method_and_assumptions": "Scene-blind linear difference imaging on native detector pixels without resampling: static scene represented in a finite Fourier basis on a shared plane, fitted across exposures and rendered onto the science exposure; reference-only construction (transient-free references) or joint construction (reference + science exposures with transient projected out); covariance-aware linear photometry with whitened difference images; matrix-free computation. Assumptions: exact WCS and ePSF models, common exposure-independent band-weighted static scene, ideal flat-fielding/photometric calibration, diagonal pixel noise, preassigned fiducial spectrum (scene-blindness), single science exposure at a time with externally supplied transient position, 5700 K static-scene blackbody and SALT3-NIR transient phases.",
+        "key_results": "Simulated Roman: multiple-reference case (8 pilot epochs): UNDULA reference-only bias -0.08% (within 0.1% tolerance) at S/N 34.3 vs baseline +3.68% bias at S/N 34.5 (95% of science-only limit). Single-reference case (epoch 2 only): baseline +5.03% bias; UNDULA reference-only +1.86% bias (S/N 29.1); UNDULA joint construction +0.04% bias at S/N 27.7 (76% of science-only limit), leverage score 0.332. Whitening reduces adjacent-pixel correlation to ~-0.004 vs +0.490/+0.342 for baselines. Real JADES: AT 2022aewf 28.09±0.11 mag, S/N=10.0 (95% of science-only); SN 2023adto 28.45±0.18 mag, S/N=5.9 (84%), leverage 0.144; drizzled-reference consistency checks 28.08±0.11 (S/N 10.3) and 28.52±0.19 (S/N 5.7); five transient-free sources show no pixel beyond 5σ, residuals ≤3σ; blank-sky correlations +0.08/+0.06 from omitted native NIRCam correlations.",
+        "caveats": "No astrometric/PSF modeling error propagation; diagonal noise model ignores interpixel capacitance correlations; chromatic PSFs not handled; single-exposure scope with externally supplied position; photometric calibration/bandpass departures unexamined; single-reference reference-only construction fails (+1.86%); joint construction trades ~5% S/N for bias suppression; JWST results are illustrative, not bias-quantified; ±1000 K blackbody perturbation shifts bias ~0.01%, ±2-day phase shift <0.08%.",
+        "relevance": "Directly relevant to supernova cosmology and transient photometry with Roman and JWST: provides a reusable native-pixel, bias-controlled differencing framework that achieves <0.1% flux bias where conventional PSF-matched drizzle shows several-percent biases, with quantitative S/N trade-offs and overfitting diagnostics—directly applicable to high-precision Type Ia cosmology and cluster/host-galaxy subtraction in undersampled space-based data.",
+        "code_links": [
+          "https://github.com/thomasvrussell/undula"
+        ],
+        "tool_calls_used": 6,
+        "figure_insights": "Figure 3 (simulated Roman): multiple-reference and single-reference rows show UNDULA difference images with host-galaxy residuals removed and near-zero adjacent-pixel correlations, while PSF-matched drizzle baselines retain strong correlations and several-percent flux bias; rightmost column shows exact 1σ and fractional bias from noise-free twins. Figure 5 (JADES): rendered static scene removes host galaxy cleanly, transients visible in PSF-filtered difference images with no coherent residual after whitened-template subtraction; S/N maps show no >5σ pixels.",
+        "figures": [
+          {
+            "index": 1,
+            "caption": "Figure 1: Shared-plane forward model for one native reference pixel in a simulated Roman F106 exposure. Scene: the projected band-weighted sky faf_{a} on exposure aa’s detector plane, its flux-conserving counterpart ff on the shared plane (Equation 3), the sky f˘\\breve{f} band-limited to νc\\nu_{c}, its periodic extension f˘L\\breve{f}_{L}, and the coefficients fαf^{\\alpha} at the retained frequencies 𝝂α\\bm{\\nu}_{\\alpha} in the Fourier domain of the shared plane. To make the periodic repetition visible, f˘L\\breve{f}_{L} is displayed over a wider field of view spanning Ω\\Omega, with the tile 𝒯L\\mathcal{T}_{L} dashed, whereas all other spatial panels show a zoomed view around pixel ii. Response: the effective response kernel κi\\kappa_{i} of pixel ii on the detector plane, its transported form ",
+            "image_url": "https://arxiv.org/html/2612.29799v1/fig_reference_pixel.png"
+          },
+          {
+            "index": 2,
+            "caption": "Figure 2: Simulated Roman F106 observing sequence and injected Type Ia supernova. (a) Dates and V3 position angles, measured east of north, for the 17 visits: 11 transient-free reference visits across the pilot and extended phases, and six core science visits spaced by 10 days. Shaded bands mark the observing windows, and the dashed curve shows the nominal roll angle. (b) Native-pixel cutouts of reference epoch 2 and target science epoch 13, with gold ticks marking the supernova site. (c) Injected light curve across the core window, with target epoch 13 highlighted by a circle; numbers along the bottom give the ideal single-exposure S/N at each science visit for a known supernova position.",
+            "image_url": "https://arxiv.org/html/2612.29799v1/fig_roman_schedule.png"
+          },
+          {
+            "index": 3,
+            "caption": "Figure 3: Difference-imaging comparison for the simulated Roman supernova at science epoch 13. (a) Multiple-reference case using pilot epochs 1–8: the PSF-matched drizzle baseline and the UNDULA reference-only construction. (b) Single-reference case using epoch 2 alone: the baseline, the reference-only construction, and the joint construction, which additionally incorporates the six science visits. For UNDULA, “Difference” shows the delivered whitened difference image (Equation 146). In that column, “corr.” gives the empirical Pearson correlation between horizontally adjacent background pixels across the full noisy frame; evaluating the whitened background covariance via Equation 157 predicts −0.001-0.001, −0.002-0.002, and +0.002+0.002 for the three UNDULA rows. The two “Difference −- SN”",
+            "image_url": "https://arxiv.org/html/2612.29799v1/fig_roman_difference.png"
+          }
+        ],
+        "figures_inspected": 0
+      }
+    },
+    {
+      "arxiv_id": "2612.30936",
+      "version": 1,
+      "title": "Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data",
+      "authors": [
+        "Oleg Savchenko",
+        "Yannick Wishaupt",
+        "Christoph Weniger"
+      ],
+      "abstract": "Reconstructing cosmic fields from large-scale structure data is a key problem in cosmology, and it becomes especially challenging on small scales, where nonlinear evolution, baryonic effects, and the discreteness of galaxy catalogs make explicit likelihood modeling difficult. We present a simulation-based method for probabilistic field reconstruction from sparse galaxy point-cloud data that is applicable to general non-differentiable simulators. The method combines graph neural network embeddings of the input galaxy catalog with a structured Gaussian neural posterior model, enabling efficient training and sampling while yielding a tractable approximation to the posterior over dark matter field initial conditions (ICs). We validate the method on simulated galaxy catalogs by comparing the resulting samples with the true underlying ICs using field-level comparisons, summary statistics, and resimulation-based consistency checks. Our results show that the method recovers the dominant structure of the ICs and reconstructs the corresponding present-day dark matter field with good fidelity, making it a promising step toward probabilistic reconstruction from sparse galaxy catalogs.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "published": "2026-12-18T15:07:04Z",
+      "updated": "2026-12-18T15:07:04Z",
+      "abs_url": "https://arxiv.org/abs/2612.30936v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30936v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors present a simulation-based method for probabilistic reconstruction of dark matter initial conditions from sparse galaxy point-cloud catalogs, combining graph neural network embeddings with a structured Gaussian neural posterior model. The approach is designed for general non-differentiable simulators and is validated on simulated catalogs via field-level comparisons, summary statistics, and resimulation consistency checks. It recovers dominant initial-condition structure and yields present-day dark matter fields with good fidelity.",
+      "impact_score": 7,
+      "impact_note": "A promising, technically solid advance for field-level cosmological inference from sparse galaxy data, though still demonstrated mainly on simulations rather than real observations.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "Simulated Quijote-based NN-body emulator catalogs: N_sim=2000 tuples of DM ICs (z=127), present-day overdensity fields, and HOD galaxy catalogs; fiducial Quijote cosmology, 250 Mpc/h box, 128^3 particles, 64^3 grid (ICs cut at k_Nyq≈0.8 h/Mpc), FoF halo finding (b=0.2, >=20 particles, M_h≳1.3e13 h^-1 Msun), fixed HOD (log M_min=13.0, sigma_logM=0.2, log M_0=13.1, log M_1=14.3, alpha=0.75), ~7500 galaxies per catalog. No real survey data.",
+        "method_and_assumptions": "Simulation-based inference (SBI) with graph neural network (GNN) embeddings of 3D galaxy point clouds (3 message-passing layers, r_link=20 Mpc/h, scatter-to-grid r_link=7.8 Mpc/h, ~60 Mpc/h aggregation, periodic 3D residual U-Net) feeding a structured Gaussian neural posterior estimation (GNPE) model: Laplace approximation of log p(G|z) with catalog-dependent MAP estimator and likelihood precision Q_L = R(G) F R(G) (Fourier-diagonal D shared across sims, real-space catalog-dependent modulation R), ~1.8M params per network. Assumes fixed fiducial Quijote cosmology, fixed HOD, Gaussian prior, quadratic likelihood expansion, and that the emulator/HOD faithfully represent reality.",
+        "key_results": "1000 posterior samples per held-out test catalog; samples recover dominant IC and final-field structure; one-point PDFs and two-/three-point statistics of reconstructed vs true fields agree closely, with minor deviations such as a ≲10% excess in the small-scale resimulated power spectrum; posterior uncertainty tracks true reconstruction error to within ~1% across galaxy environments, but modes at k≈0.1-0.4 h/Mpc are mildly overconfident (posterior std underestimated by ≲20%).",
+        "caveats": "Validation is entirely on simulated catalogs from the same emulator/HOD used for training (no real data); fixed cosmology and HOD; Laplace/quadratic likelihood approximation and structured precision are approximations; small-scale power spectrum excess ≲10% and ≲20% overconfidence at k≈0.1-0.4 h/Mpc; only log10 host-halo mass used as node feature; results qualitatively similar across held-out catalogs but no real-survey test.",
+        "relevance": "Directly relevant to galaxy clusters/cosmology: provides a probabilistic field-reconstruction framework that could turn sparse galaxy/halo catalogs into posterior samples of dark-matter ICs and present-day fields, enabling field-level inference, uncertainty quantification, and resimulation-based consistency checks for cluster/LSS analyses; however, current validation is simulation-only and does not yet address real cluster catalogs, baryonic effects, or cosmological parameter variation.",
+        "code_links": [],
+        "tool_calls_used": 5,
+        "figure_insights": "Figure 2 (one test catalog): True final field and resimulated final field show similar filamentary structure (green/yellow filaments on dark background); IC samples and IC MAP reproduce the large-scale red/blue (positive/negative) blob pattern of the true IC, though MAP is smoother/more diffuse than the true IC; IC std map (x1e-2) shows patchy ~1-1.5e-2 uncertainty with darker (lower-std) regions; resimulated std map shows filament-like structure with std ~1-1.5.",
+        "figures": [
+          {
+            "index": 2,
+            "caption": "Figure 2: Given an observed 3D galaxy point cloud 𝒢obs\\mathcal{G}_{\\rm obs} (upper left, green dots), the GNPE model produces the IC MAP estimate 𝐳MAP=𝛍^ϕ​(𝒢obs)\\mathbf{z}_{\\rm MAP}=\\hat{\\bm{\\upmu}}_{\\phi}(\\mathcal{G}_{\\rm obs}) and samples 𝐳sample\\mathbf{z}_{\\rm sample} defined on a 64364^{3} grid (center), which can then be resimulated forward to obtain constrained realizations of the unobserved present-day DM field 𝐱resim\\mathbf{x}_{\\rm resim} (bottom left). Rightmost column: IC sample and resimulation standard deviations show spatially varying uncertainty set by 𝐐ϕ​(𝒢obs)\\mathbf{Q}_{\\phi}(\\mathcal{G}_{\\rm obs}). All slices are averaged over 31.25​Mpc/h31.25\\,{\\rm Mpc}/h slabs.",
+            "image_url": "https://arxiv.org/html/2612.30936v1/fig2_samples.png"
+          },
+          {
+            "index": 1,
+            "caption": "Figure 1: Overview of the 3D point-cloud GNPE training and inference pipelines. GNN–CNN estimators map galaxy catalogs 𝒢\\mathcal{G} to grid-based DM IC field representations 𝐳\\mathbf{z}, learning the MAP reconstruction 𝛍^ϕ​(𝒢)\\hat{\\bm{\\upmu}}_{\\phi}(\\mathcal{G}) and likelihood precision 𝐐ϕL​(𝒢)\\mathbf{Q}^{\\rm L}_{\\phi}(\\mathcal{G}) that define an approximate Gaussian posterior over ICs for generating constrained IC samples 𝐳sample\\mathbf{z}_{\\rm sample} and their final-field resimulations 𝐱resim\\mathbf{x}_{\\rm resim}.",
+            "image_url": "https://arxiv.org/html/2612.30936v1/fig1_method_diagram.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    },
+    {
+      "arxiv_id": "2612.30501",
+      "version": 1,
+      "title": "Breaking the First-Order Degeneracy between Type Ia Supernova Luminosity Evolution and Cosmic Distance-Duality Violations with Compact Radio Sources and Galaxy Clusters",
+      "authors": [
+        "Jian Hu",
+        "Yi Liu",
+        "Chen Wang",
+        "Jia Zhao",
+        "Liangqing Zhu",
+        "Jianping Hu"
+      ],
+      "abstract": "Standardized Type Ia supernova luminosity evolution and cosmic distance-duality relation violations produce nearly collinear trends against purely geometric rulers. Using 87 distinct \\pantheon\\ supernovae matched without reuse to 50 Very Long Baseline Interferometry compact radio sources (CRS) and 37 Sunyaev--Zel'dovich (SZ)/X-ray galaxy clusters, while retaining the full $87\\times 87$ covariance, we show that breaking this first-order degeneracy under a shared redshift basis hinges on the assumed cluster X-ray propagation response rather than merely adding probes. Because standard SZ/plasma scaling gives $D_A^{\\rm SZ/X}=η_X^2 D_A$, imposing a common optical/X-ray response ($η_X=η_{\\rm opt}$) gives the clusters a first-order sensitivity to the linear duality slope $η_0$ opposite in sign to that of the purely geometric CRS, breaking the collinearity with the linear evolution slope $ε_1$ and yielding $ε_1=-0.180_{-0.267}^{+0.279}$~mag and $η_0=0.094_{-0.114}^{+0.124}$. By contrast, holding $η_X=1$ on the identical 87 pairs restores collinearity and shifts $ε_1$ by $0.631$~mag (to $-0.811$~mag). Relaxing the cross-band relation reopens the evolution--optical duality degeneracy. An independent X-ray slope is constrained by the inter-probe contrast (assuming negligible coherent cluster-scale drift), yet leaves $ε_1$ and optical duality strongly coupled. The separation persists under exponential duality, demonstrating that it does not rely on optical magnitude curvature, whereas restricting anchors to the overlapping redshift window substantially widens the uncertainty on $ε_1$. Under exact CDDR, the 50 CRS give $ε_1=-0.025_{-0.207}^{+0.208}$~mag, and all tested joint models remain compatible with constant SN Ia\\ luminosity and exact CDDR.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-18T10:52:51Z",
+      "updated": "2026-12-18T10:52:51Z",
+      "abs_url": "https://arxiv.org/abs/2612.30501v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30501v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "galaxy clusters"
+      ],
+      "summary": "The paper tests whether Type Ia supernova luminosity evolution can be separated from cosmic distance-duality violations by combining 87 Pantheon supernovae with 50 VLBI compact radio sources and 37 SZ/X-ray galaxy clusters, using full covariance and a shared redshift basis. It finds that the separation depends critically on the assumed cluster X-ray propagation response: a common optical/X-ray response breaks the first-order degeneracy and yields epsilon_1=-0.180 and eta_0=0.094, while fixing eta_X=1 restores collinearity and shifts epsilon_1 by ~0.631 mag. All joint models remain compatible with constant SN Ia luminosity and exact CDDR.",
+      "impact_score": 7,
+      "impact_note": "A focused but methodologically important cosmology result that clarifies a key degeneracy and shows cluster X-ray response assumptions can dominate SN/duality inference.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "Pantheon++ compilation (1701 bias-corrected light-curve records; 1550 SNe; 1543 distinct CID labels) matched without reuse to 120 intermediate-luminosity VLBI compact radio sources (CRS; Cao et al., z=0.462-2.730) and 38 SZ/X-ray galaxy clusters (Bonamente et al., z=0.142-0.890); global assignment yields 87 pairs (37GC+50CRS), with 87 distinct rows/CIDs, min pairwise angular separation 10.09 arcsec, full 87x87 SN covariance retained. Selected CRS span z=0.462-2.198 (paired SNe z=0.462-2.261); selected clusters span z=0.142-0.826 (paired SNe z=0.141-0.789).",
+        "method_and_assumptions": "Global uniqueness-constrained matching of SNe to CRS/clusters; joint likelihood over 87 pairs with full STAT+SYS covariance, marginalizing over asymmetric cluster distance uncertainties, probe-specific empirical residual dispersions, and calibration priors. CRS distances D_A=l_m/theta_obs with l_m=11.03+/-0.25 pc and 10% fractional angular-size floor; clusters use spherical hydrostatic-equilibrium SZ/X-ray distances with radial temperature structure and double-beta gas profile. Key assumption: cluster X-ray propagation response (H_C: eta_X=eta_opt=1+eta_0 z vs H_O: eta_X=1); cosmology/SN calibration priors; negligible coherent cluster-scale drift for independent X-ray slope.",
+        "key_results": "Under H_C: epsilon_1=-0.180_{-0.267}^{+0.279} mag and eta_0=0.094_{-0.114}^{+0.124} (rho_eps-eta=-0.754). Under H_O (identical pairs): epsilon_1=-0.811_{-0.478}^{+0.927} mag, eta_0=0.609_{-0.657}^{+0.705} (rho=-0.894), a 0.631 mag shift in epsilon_1. Single-probe: CRS alone epsilon_1=-1.010_{-0.336}^{+0.753}, eta_0=1.043_{-0.898}^{+0.666} (rho=-0.856); GC alone epsilon_1=0.794_{-1.418}^{+1.105}, eta_0=0.629_{-0.753}^{+0.889} (rho=+0.861). Joint fit reduces sigma(epsilon_1) from 0.657 to 0.276 mag (2.38x) and sigma(eta_0) from 0.674 to 0.119 (5.65x). Independent X-ray slope: D_X=0.125 (95% [-0.092,0.366]) but epsilon_1=-0.97+/-0.70 mag, rho=-0.893. Exponential duality: H_O sigma(epsilon_1)=1.00 mag (rho=-0.963) vs H_C epsilon_1=-0.183, sigma=0.286 mag. Exact CDDR: 50 CRS give epsilon_1=-0.025_{-0.207}^{+0.208} mag. All models compatible with constant SN Ia luminosity and exact CDDR.",
+        "caveats": "Separation hinges on the assumed cluster X-ray propagation response, not on probe count; H_O restores collinearity and shifts epsilon_1 by 0.631 mag. Independent X-ray slope leaves epsilon_1 and optical duality strongly coupled. Overlap-only redshift window (0.462<=z<=0.826) widens sigma(epsilon_1) from 0.28 to ~0.9 mag. Prior-box effects inflate single-probe marginals; contraction ratios depend on priors and response. Cluster distances rely on hydrostatic equilibrium and gas-profile assumptions; CRS rely on fixed l_m and 10% floor. All joint models remain compatible with constant luminosity and exact CDDR; no detection of duality violation.",
+        "relevance": "Directly relevant to cluster/cosmology: quantifies how SZ/X-ray cluster distances can break the SN Ia evolution vs distance-duality degeneracy only under a common optical/X-ray propagation response; provides a reusable matching/covariance framework and a concrete systematic check (response assumption) for joint SN+cluster+radio cosmology.",
+        "code_links": [
+          "https://github.com/HUJIAN0000/CosmoMatcher/releases/tag/v1.4.3",
+          "https://github.com/HUJIAN0000/SNIa-Evolution-CDDR/releases/tag/v1.1",
+          "https://github.com/HUJIAN0000/SNIa-Evolution-CDDR/releases/tag/v2.0.0"
+        ],
+        "tool_calls_used": 4,
+        "figure_insights": "Figure 3 (7-parameter corner plot, identical 87 pairs, all parameters marginalized): blue H_C contours are tight and compact in epsilon_1 (~-0.2) and eta_0 (~0.1), while orange H_O contours are much broader and shifted (epsilon_1 down to ~-1.5, eta_0 up to ~1.5), with strong negative epsilon_1-eta_0 correlation in both; l_m (~11.0 pc), s_CRS (~0.4 mag), s_GC (~0.2-0.3 mag) and delta_cal,GC (~0.0) are similar between the two cases; 1D marginals show H_C narrower/taller peaks for epsilon_1 and eta_0, while H_O is broader/flatter.",
+        "figures": [
+          {
+            "index": 1,
+            "caption": "Figure 3: Seven-parameter posterior comparison on the identical 87-pair dataset (37GC+50CRS) between the common optical/X-ray response (ℋC\\mathcal{H}_{\\rm C}, blue) and the fixed X-ray response (ℋO\\mathcal{H}_{\\rm O}, orange). Contours enclose 68% and 95.45% posterior mass.",
+            "image_url": "https://arxiv.org/html/2612.30501v1/fig3.png"
+          },
+          {
+            "index": 2,
+            "caption": "Figure 8: Seven-parameter posterior comparison across asymmetric cluster-error prescriptions on the identical 87-pair dataset under ℋC\\mathcal{H}_{\\rm C}. Blue: primary normalized latent-offset model; orange: archived-code error sides with linear propagated widths; green: printed-equation error sides with linear propagated widths; grey: archived-code error sides with logarithmic endpoint widths. Contours enclose 68% and 95.45% posterior mass.",
+            "image_url": "https://arxiv.org/html/2612.30501v1/fig8.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    },
+    {
+      "arxiv_id": "2612.31143",
+      "version": 1,
+      "title": "Cosmological parameters measurements with very-high energy gamma rays",
+      "authors": [
+        "Lucas Gréaux"
+      ],
+      "abstract": "The extragalactic background light (EBL), the sum of all emissions from astrophysical objects since the cosmic dark ages, can act as a target photon field for very-high energy (VHE; $E > 100$ GeV) $γ$-rays. In this talk, we present the possible measurements enabled by this interaction, spanning both particle physics and cosmology. In particular, based on the results from the past decades of $γ$-ray astronomy, we present constraints on the decay rate of hypothetical axion-like particles, as well as the current and potential future $γ$-ray cosmology measurements of the local expansion rate of the Universe, the Hubble constant $H_0$.",
+      "primary_category": "astro-ph.HE",
+      "categories": [
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-18T16:51:40Z",
+      "updated": "2026-12-18T16:51:40Z",
+      "abs_url": "https://arxiv.org/abs/2612.31143v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31143v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The talk reviews how the extragalactic background light can serve as a target photon field for very-high-energy gamma rays, enabling constraints on hypothetical axion-like particle decay rates and cosmological measurements of the local expansion rate H0. It synthesizes past gamma-ray astronomy results and outlines current and potential future H0 constraints from VHE gamma-ray observations.",
+      "impact_score": 5,
+      "impact_note": "Relevant cosmology-oriented review with potential H0 leverage, but it is a synthesis/talk rather than a new high-precision measurement or landmark method.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "Not a single survey/catalog; based on current-generation ground-based VHE gamma-ray observations (IACTs/Fermi-LAT) of the extragalactic background light (EBL), compared with galaxy-count IGL measurements (5–20% precision) and future CTAO simulations. Baseline flat ΛCDM: Ωm=0.3, ΩΛ=0.7, H0=70 km/s/Mpc.",
+        "method_and_assumptions": "EBL optical-depth τ(E,z) from VHE gamma-ray absorption (Breit–Wheeler pair production), compared with galaxy-count IGL; ALP decay into two photons constrained by requiring IGL + ALP component not exceed the gamma-ray-derived EBL. Assumes ALPs make up all dark matter, ALP masses m_a ≥ 0.5 eV, and a concordance ΛCDM cosmology (H0 free only in the Hubble-constant section).",
+        "key_results": "ALP effective coupling g_{aγ} upper limits (red solid line) improve over prior limits and are comparable to recent works; constraints span m_a ~0.5–30 eV, reaching ~few×10^-12 GeV^-1 at high mass. Gamma-ray cosmology can measure H0 independently of the Hubble tension; CTAO simulations indicate ~3% precision on H0, with percent-level galaxy-count EBL measurements expected from future surveys.",
+        "caveats": "Results are preliminary (watermark) and adapted from [9]; ALP limits assume ALPs constitute all dark matter and rely on EBL agreement between gamma-ray and galaxy-count measurements, which is only at 5–20% precision; no explicit numerical H0 constraint value is given beyond the ~3% CTAO forecast; figure lacks error bars and the Hubble-tension comparison plot (Fig. 2) is not shown.",
+        "relevance": "Directly relevant to clusters/cosmology: provides an independent, gamma-ray-based route to H0 and to EBL/IGL decomposition, complementing cluster-based cosmology and offering a potential independent handle on the Hubble tension; also a new constraint channel on ALP dark matter.",
+        "code_links": [],
+        "tool_calls_used": 5,
+        "figure_insights": "Figure 1: log-log plot of g_{aγ} vs ALP mass. Red solid line (gamma-ray limits, STeVECat, in preparation) sits below the black dashed IACT/Fermi-LAT (Bernal+ '23) and grey dotted direct/indirect EBL (Porras-Bedmar+ '24) curves across most of the mass range, reaching ~4×10^-12 GeV^-1 near m_a~20 eV. Excluded regions: CAST (red, low mass), Solar ν and Globular clusters (green, top), JWST/WINERED/MUSE/DESI (teal/blue, low masses), HST and CMB (dark blue, high masses). Large 'PRELIMINARY' watermark.",
+        "figures": [
+          {
+            "index": 1,
+            "caption": "Figure 1: Effective axion–photon coupling, ga​γg_{a\\gamma}, as a function of ALP mass, mam_{a}. The red solid line indicates the upper limits derived from γ\\gamma-ray measurements.[8, 9] For comparison, the black dashed line shows constraints derived from combined VHE and HE γ\\gamma-ray observations,[4] and the dotted gray line reflects limits based on direct and indirect EBL measurements.[16] Parameter space above each curve is excluded. The shaded regions represent exclusion bounds from other searches.[13] Adapted from [9].",
+            "image_url": "https://arxiv.org/html/2612.31143v1/alp_limits.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    }
+  ]
+}

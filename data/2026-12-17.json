@@ -1,7 +1,7 @@
 {
   "date_str": "2026-12-17",
-  "generated_at": "2026-12-20T00:50:32.792757Z",
-  "total_fetched": 7,
+  "generated_at": "2026-12-21T10:57:50.724376Z",
+  "total_fetched": 8,
   "categories": [
     "astro-ph"
   ],
@@ -301,6 +301,116 @@
             "index": 2,
             "caption": "Figure 2: Example line-intensity maps for a simulation close to the fiducial parameter choice. The left panel shows the underlying LIM signal, while the right panel shows the same realization after adding Gaussian noise with amplitude σpix=1.5×104​Jy​sr−1\\sigma_{\\rm pix}=1.5\\times 10^{4}\\,\\mathrm{Jy\\,sr^{-1}}. The noise in this example demonstrates how the signal from the field can be swamped by instrumental noise, underscoring the importance of having an inference method that is robust to low signal-to-noise ratio.",
             "image_url": "https://arxiv.org/html/2612.27730v1/lim_map_with_noise.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    },
+    {
+      "arxiv_id": "2612.29519",
+      "version": 1,
+      "title": "Spectrotomographic Weak Lensing of redMaPPer Galaxy Clusters",
+      "authors": [
+        "D. Yushchenko",
+        "J. Myles",
+        "A. Amon",
+        "S. Bocquet",
+        "D. Gruen",
+        "S. Fu",
+        "M. Kluge",
+        "E. Bulbul",
+        "J. U. Lange",
+        "Y. Zhang",
+        "J. Aguilar",
+        "S. Ahlen",
+        "S. BenZvi",
+        "F. Beutler",
+        "D. Bianchi",
+        "D. Brooks",
+        "A. Carnero Rosell",
+        "T. Claybaugh",
+        "A. de la Macorra",
+        "J. E. Forero-Romero",
+        "E. Gaztanaga",
+        "Satya Gontcho A Gontcho",
+        "G. Gutierrez",
+        "K. Honscheid",
+        "M. Ishak",
+        "J. Jimenez",
+        "T. Karim",
+        "D. Kirkby",
+        "A. Kremin",
+        "O. Lahav",
+        "A. Lambert",
+        "M. Landriau",
+        "L. Le Guillou",
+        "A. Leauthaud",
+        "M. E. Levi",
+        "M. Manera",
+        "A. Meisner",
+        "R. Miquel",
+        "J. Moustakas",
+        "S. Nadathur",
+        "E. Paillas",
+        "W. J. Percival",
+        "F. Prada",
+        "I. Perez-Rafols",
+        "C. Ravoux",
+        "G. Rossi",
+        "L. Samushia",
+        "E. Sanchez",
+        "C. Saulder",
+        "D. Schlegel",
+        "M. Schubnell",
+        "H. Seo",
+        "J. Silber",
+        "M. Siudek",
+        "G. Tarle",
+        "B. A. Weaver",
+        "R. Zhou"
+      ],
+      "abstract": "We present a first detection of a stacked weak gravitational lensing measurement over a large sky area using source galaxies with exclusively spectroscopic redshifts. With shape measurements from the Dark Energy Survey Year 3 sample and spectroscopic redshifts from the Dark Energy Spectroscopic Instrument Data Release 2 for approximately 1.5 million source galaxies, we measure the excess surface density around redMaPPer galaxy clusters and groups with a signal-to-noise ratio of 29, compared to 45 for conventional photometric weak lensing. Spectrotomographic lensing eliminates two important sources of systematic uncertainty in photometric weak lensing: source photometric redshift errors and contamination by cluster members. We directly compare the two lensing measurements across a range of lens redshifts and richnesses without requiring representative spectroscopy of the photometric source sample. We find consistency between the measurements with an overall amplitude ratio of 1.00 +/- 0.05. Our results highlight the potential of combining wide-area imaging and spectroscopic surveys to obtain complementary weak lensing measurements and to empirically test photometric weak lensing calibration as the systematic requirements of cosmological analyses become increasingly stringent.",
+      "primary_category": "astro-ph.CO",
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-17T19:00:06Z",
+      "updated": "2026-12-17T19:00:06Z",
+      "abs_url": "https://arxiv.org/abs/2612.29519v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29519v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "galaxy clusters"
+      ],
+      "summary": "The authors present the first stacked weak gravitational lensing detection using exclusively spectroscopic source redshifts, combining Dark Energy Survey Year 3 shapes with DESI DR2 redshifts for ~1.5 million galaxies around redMaPPer clusters and groups. They measure excess surface density with S/N ~29 (vs ~45 for photometric lensing) and find consistency with photometric measurements (amplitude ratio 1.00 ± 0.05), while eliminating photo-z errors and cluster-member contamination.",
+      "impact_score": 7,
+      "impact_note": "A first spectroscopic-redshift weak-lensing detection with a direct, calibration-relevant comparison to photometric lensing, but with lower S/N and still an incremental rather than transformative cosmological result.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "DES Y3 weak-lensing shape catalog (~24 million photometric source galaxies) cross-matched to DESI DR2 spectroscopy (~1.5 million spectroscopic source galaxies, BGS/LRG/ELG), with eROMaPPer optically selected clusters/groups as lenses (~44,600 lenses); DES Y3/DESI overlap defined via HEALPix NSIDE=64, 1 arcsec match radius.",
+        "method_and_assumptions": "Stacked excess surface density (Delta Sigma) around eROMaPPer lenses using photometric vs spectroscopic source redshifts; spectrotomographic lensing uses DESI DR2 high-confidence redshifts (Ross et al. 2025 cuts), with four tomographic bins; photometric lensing includes redshift uncertainty; constant amplitude-ratio fit of Delta Sigma_phot/Delta Sigma_spec via weighted least squares with full covariance. Assumptions: DESI spectroscopic sample is not representative of the DES photometric source population (selection bias), catastrophic spectroscopic redshift biases neglected after quality cuts, and the amplitude-ratio comparison relies on simplifying assumptions for ratios of noisy measurements.",
+        "key_results": "Spectrotomographic detection S/N = 29 vs 45 for photometric lensing (including redshift uncertainty). Spectroscopic uncertainties typically only ~2x larger despite ~16x fewer sources. Overall photometric/spectroscopic amplitude ratio r = 1.00 +/- 0.05, statistically consistent with unity on all scales; consistency across lens richness, lens redshift, and source redshift bins. Detection significance driven by more numerous low-richness systems.",
+        "caveats": "Spectroscopic sample is selection-biased and not representative of the photometric source population; only a fraction of available DESI data used; spectrotomographic S/N is lower (29 vs 45); amplitude-ratio test is sensitive to combined systematics rather than isolating photo-z bias; catastrophic DESI redshift biases neglected; ratio-of-noisy-measurements assumptions; cluster-member contamination and baryonic/selection effects not fully modeled.",
+        "relevance": "Provides a first wide-area spectrotomographic weak-lensing detection and an empirical ~5%-level test of photometric weak-lensing calibration for cluster/group masses, complementing photometric lensing and useful for precision cosmology with DES/DESI and future Rubin/Euclid/Roman + DESI/4MOST/PFS combinations.",
+        "code_links": [
+          "https://github.com/darynaYus/spectrotomographic-lensing-paper"
+        ],
+        "tool_calls_used": 6,
+        "figure_insights": "Figure 2 schematic: photometric sources (gold circles, N ~ 24 million) have uncertain redshifts and potential cluster-member contamination; spectroscopic sources (purple stars, N ~ 1.5 million) have precise redshifts and unambiguous background selection, with cluster-member/foreground/background galaxies marked by crosses. Bottom redshift-distribution histograms show the DESI spectroscopic sample is not representative of the DES photometric sample. No other figures inspected.",
+        "figures": [
+          {
+            "index": 2,
+            "caption": "Figure 2: Schematic illustration of photometric and spectrotomographic weak lensing (top) and redshift distributions of the lens and source galaxy samples used in this work (bottom). The 24 million DES photometric source galaxies used here (gold circles) have uncertain redshifts, leading to potential contamination by galaxies physically associated with the lens. Spectroscopic DESI×\\crossproductDES sources (purple stars) enable the direct identification and exclusion of foreground and cluster member galaxies (crosses), albeit for a substantially smaller source galaxy sample (1.5 million). The bottom panel shows the redshift distributions of the photometric (filled histograms) and spectroscopic (unfilled histograms) source samples in each of the four DES Y3 tomographic bins, alongside the le",
+            "image_url": "https://arxiv.org/html/2612.29519v1/weak_lensing_diagram_new.png"
+          },
+          {
+            "index": 1,
+            "caption": "Figure 1: Datasets used in this work. The lensing analysis of this work characterizes galaxy clusters identified from Legacy Survey imaging. In this work, we combine the Dark Energy Survey Year 3 (DES Y3) galaxy sample and the Dark Energy Spectroscopic Instrument Data Release 2 (DESI DR2) datasets to produce a background galaxy sample with spectroscopic redshifts. In practice, our primary analysis therefore relies upon the equatorial region where DES and DESI overlap.",
+            "image_url": "https://arxiv.org/html/2612.29519v1/photvspec_fig_1_2.png"
           }
         ],
         "figures_inspected": 1
