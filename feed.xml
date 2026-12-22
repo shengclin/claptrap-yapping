@@ -4,7 +4,109 @@
     <title>Daily Astro-ph Digest</title>
     <link>https://shengclin.github.io/claptrap-yapping</link>
     <description>Galaxy Clusters &amp; Cosmology</description>
-    <lastBuildDate>Mon, 21 Dec 2026 11:08:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:42:04 +0000</lastBuildDate>
+    <item>
+      <title>[9/10] The Frontier-E Simulation: Exascale Hydrodynamics for Cosmological Surveys</title>
+      <link>https://arxiv.org/abs/2612.34287v1</link>
+      <guid isPermaLink="false">2612.34287v1</guid>
+      <pubDate>Mon, 21 Dec 2026 08:35:09 +0000</pubDate>
+      <description>Frontier-E is a four-trillion-particle cosmological hydrodynamic simulation in a 4.656 Gpc box evolved to z=0 using CRK-HACC, jointly modeling gas and dark matter. It resolves over 550,000 clusters above 1e14 Msun and produces a full-sky lightcone with halo/galaxy catalogs and X-ray, SZ, and lensing maps, enabling realistic mock surveys and quantification of baryonic effects on clustering and halo populations.
+
+Impact note: A landmark exascale hydrodynamic simulation that directly advances cluster cosmology, baryonic-physics modeling, and survey mock-data generation at unprecedented volume and statistical reach.
+
+Dataset/simulation: Frontier-E hydrodynamic simulation: 2 x 12600^3 particles (1.13e9 Msun CDM, 2.12e8 Msun baryons) in a 3.15 Gpc comoving box (4.656 Gpc full-sky lightcone), z=200 to z=0, Planck 2018 cosmology; matched gravity-only run with same box/IC/softening; &gt;550,000 clusters with M500c&gt;1e14 Msun (&gt;2,000 above 1e15 Msun), ~75,000 above 1e14 Msun at z=1; 50.2 trillion particle lightcone records.
+
+Key results: At z=0, Frontier-E broadly reproduces observed LX-M500c normalization and group-scale steepening; median ICM gas density profile for 63,713 halos with 1e14.5&lt;M500c&lt;1e15 Msun agrees with Croston/McDonald/Lyskova measurements; baryonic suppression of matter power spectrum at z=0 lies within FLAMINGO/MTNG740/TNG300/EAGLE range, closest to MillenniumTNG; lightcone yields tSZ/kSZ/X-ray/lensing maps and aperture measurements with Spearman residual correlations (tSZ-X-ray 0.43, tSZ-lensing 0.58, X-ray-lensing 0.27, lensing-tSZ 0.48, kSZ-tSZ 0.38, kSZ-lensing 0.25, X-ray-kSZ 0.16, X-ray-X-ray 0.74, tSZ-tSZ 0.50); rare z=0 halo M500c=6.57e14 Msun shows Bullet-Cluster-like gas-matter separation.
+
+Figure insights: Figure 31 (Spearman residual correlations): strong halo-level tSZ-X-ray and X-ray-X-ray correlations (0.43 and 0.74), moderate tSZ-lensing (0.58) and tSZ-tSZ (0.50), weak kSZ correlations (0.02-0.38), and near-zero X-ray-lensing residual correlation (-0.08) in map-vs-halo comparison; map-level green cells show tSZ-lensing 0.58 and tSZ-X-ray 0.43, while kSZ remains weak (0.02-0.03). Captions also show Frontier-E ICM density profile matching observational range and baryonic matter-power suppression within literature predictions.
+
+Caveats: Single realization and one cosmology; subgrid physics/calibration choices (e.g., cluster-scale calibration, feedback) can shift profiles and scaling relations; X-ray/SZ comparisons use z&lt;0.2 samples and temperature-dependent band conversions; AGN/X-ray binaries neglected; hydrostatic mass bias and mass-calibration systematics not fully corrected; galaxy stellar half-mass radii systematically larger than Hardwick et al.; TNG300 comparison shows most massive clusters systematically cool; lightcone/map systematics and line-of-sight superposition require care.</description>
+    </item>
+    <item>
+      <title>[7/10] Disentangling Active and Sterile Neutrinos in Cosmology</title>
+      <link>https://arxiv.org/abs/2612.35388v1</link>
+      <guid isPermaLink="false">2612.35388v1</guid>
+      <pubDate>Mon, 21 Dec 2026 18:14:17 +0000</pubDate>
+      <description>The paper presents the first systematic cosmological analysis in which active neutrino abundance and a massive sterile neutrino abundance vary independently, decomposing N_eff into active and sterile contributions for thermal and Dodelson-Widrow-like distributions. Using CMB, DESI DR2 and Pantheon+ data (with and without SH0ES calibration), it shows that constraints on sterile abundance depend strongly on active-sector assumptions, while the effective sterile mass remains tightly bounded at 0.039-0.076 eV (95% CL) when combining CMB and DESI. It demonstrates that a sizable sterile population can fit N_eff below the Standard Model value.
+
+Impact note: A timely, first-of-its-kind systematic treatment of active/sterile neutrino degeneracies that directly affects interpretation of current N_eff and sterile-neutrino constraints, though it does not yet change the central cosmological picture.
+
+Dataset/simulation: No simulation suite; cosmological likelihood analysis using Planck 2018 (Commander + SRoll2 + Plik-lite), ACT DR6 and SPT-3G D1 (combined as 'SPA'), DESI DR2 BAO, and Pantheon+ SNIa (with and without SH0ES calibration). Baseline 6-parameter ΛCDM plus sterile/active neutrino sector parameters; MCMC via CLASS + Cobaya, GetDist for posteriors, Gelman-Rubin R-1&lt;0.01.
+
+Key results: SPA+DESI: 95% CL upper bounds on effective sterile mass m_sterile^eff range 0.039–0.076 eV across both scenarios. Scenario A: ΔN_eff 95% CL upper bounds 0.0165–0.150; thermal relic must be significantly colder than standard active neutrinos; physical sterile mass unconstrained within prior. Scenario B: relaxing standard active abundance weakens ΔN_eff bound from 0.0878 (Case 1.2) to 0.777 (Case 1.1) with massless active neutrinos, despite total N_eff = 2.94 ± 0.21 preference in Case 1.1. Massive active neutrinos: modest relaxation of sum m_active bounds; Scenario B can weaken preference for normal ordering. SH0ES favors higher radiation density (active sector in Scenario A; light abundant sterile in Scenario B); neither scenario fully resolves H0 tension.
+
+Figure insights: Figure 1 (Case A.1.1): corner plot shows SPA (dark blue), +DESI (red), +PP (light blue), +SH0ES (pink) posteriors. N_eff peaks shift from ~2.8 (SPA/DESI) to ~3.1 (SH0ES); H0 peaks shift from ~66.5 to ~69.5 with SH0ES; σ8 rises slightly with SH0ES; ΔN_eff posteriors are broad/peaked near low values with long tails to ~0.2; m_sterile^physical is nearly flat/unconstrained (~0–3 eV); strong positive correlations between Ωc h^2, N_eff, and H0.
+
+Caveats: Constraints on ΔN_eff depend strongly on active-sector assumptions and priors; physical sterile mass unconstrained in Scenario A; ability to distinguish active vs sterile contribution is limited for light sterile neutrinos; SH0ES calibration shifts radiation density but does not resolve H0 tension; results rely on adopted priors (noted in Sec 2.3) and fixed ΛCDM background; no simulation-based validation of DW-like distribution.</description>
+    </item>
+    <item>
+      <title>[6/10] xAct_bench: Testing AI for theoretical cosmology and gravitational wave physics</title>
+      <link>https://arxiv.org/abs/2612.35283v1</link>
+      <guid isPermaLink="false">2612.35283v1</guid>
+      <pubDate>Mon, 21 Dec 2026 17:24:46 +0000</pubDate>
+      <description>xAct_bench is a 20-task benchmark for research-level theoretical cosmology and gravitational-wave calculations, requiring LLMs to produce reproducible, verifiable derivations in Mathematica using the xAct tensor-algebra package. It evaluates 21 models and finds strong domain-specific capability differences, with failures often reflecting physical-judgment/contextual errors rather than pure algebra. The benchmark is maintained as a live, updated resource.
+
+Impact note: A useful, domain-specific evaluation resource for cosmology/GW theory, but it is primarily an AI-benchmark contribution rather than a new physical result or field-wide breakthrough.
+
+Dataset/simulation: Not a physical dataset: xAct_bench is a manually written, solved and checked benchmark of 20 tasks in theoretical cosmology and gravitational-wave physics, each run 3 times (60 runs per configuration), using Mathematica/Wolfram with the xAct tensor-algebra package; 21 LLMs tested (e.g. Astra 6.3, Fable 5.2, Neon), with 3 models (Kimi K3.1 Pro, MiMo-V2.6-Pro, GLM 5.3) run only once per task due to budget constraints.
+
+Key results: Scores span a few percent to &gt;90%: best models Astra 6.3, Sol 6.2 and Fable 5.2 all reach 93.3%. Pareto frontier above ~35% is almost exclusively OpenAI models (Luna, Terra, Astra/Sol, plus Haiku). Gemini 4 Argon/Carbon vary only 5 and 7 percentage points across effort levels; Fable 5.1 and Gemini Hydrogen hit timing issues at max effort. OpenAI models are fastest, Anthropic next, Gemini/Google and open-weight models slower; MiMo-V2.6-Pro and GLM 5.3 regularly time out. Harness choice measurably affects scores; enabling/disabling web access does not measurably affect performance. Failures are often physical-judgement/contextual errors rather than algebra errors.
+
+Figure insights: No inspect_figure tool available; captions read instead. Fig 1: score vs API-equivalent cost, dashed Pareto frontier dominated by OpenAI models (Luna, Terra, Astra/Sol) with Haiku as the only non-OpenAI point; best performers Astra 6.3, Sol 6.2, Fable 5.2 at 93.3%. Fig 3: max-effort scores with error bars; asterisked single-run models lack estimated errors. Fig 4: score vs average time; OpenAI most time-efficient, Anthropic next, Gemini/open-weight slower; MiMo-V2.6-Pro and GLM 5.3 effectively capped by the 1-hour limit. Fig 5: harness, skills and web-access comparison runs (GPT-6 Luna high, GPT-6.1 Terra medium, GPT-6.1 Sol medium).
+
+Caveats: Only 20 tasks and 3 runs per task; uncertainty estimate is loose and underestimates variance for deterministic-looking tasks (binomial SE would be ~1.5x larger); three models have single-run scores with no error bars; harness/effort/web-access comparisons use few models (far from comprehensive); API-equivalent cost is only a proxy for subscription usage; benchmark snapshot ages quickly as new LLMs release; 60-minute limit causes timing failures for some models.</description>
+    </item>
+    <item>
+      <title>[6/10] Forecasting Constraints on Phenomenological Modified Gravity from CSST Multi-Probe Observations</title>
+      <link>https://arxiv.org/abs/2612.34930v1</link>
+      <guid isPermaLink="false">2612.34930v1</guid>
+      <pubDate>Mon, 21 Dec 2026 14:46:33 +0000</pubDate>
+      <description>The paper forecasts constraints on phenomenological modified gravity from CSST using mock photometric 3x2pt correlations, spectroscopic galaxy clustering, and ultra-deep Type Ia supernovae. Adopting mu_0 and Sigma_0 as theory-agnostic deviations in the Newtonian and Weyl potentials, MCMC analysis shows that combining probes tightens constraints to sigma(mu_0) ~ 0.2 and sigma(Sigma_0) ~ 0.06, improving mu_0 precision by about a factor of two over single-probe combinations.
+
+Impact note: A solid, well-designed cosmology forecast with concrete multi-probe degeneracy-breaking gains, though it is a simulation-based projection rather than new observational evidence.
+
+Dataset/simulation: CSST mock data: wide-field photometric 3x2pt (fsky~0.42, 9-band NUV/uu/gg/rr/ii/zz/WV/WI/vv, 5sigma limits 23.2-26.7 AB mag), single galaxy sample split into 4 photo-z bins (0-0.6, 0.6-1.2, 1.2-1.8, 1.8-4.0), total density ~28 arcmin^-2 (mean n_g=7.9, 11.5, 4.6, 3.7 arcmin^-2), 254 data points (54 gg, 120 kk, 80 gkappa), 5&lt;=ell&lt;=3000 with ell&gt;=50 and kmax=0.3 Mpc^-1; plus spectroscopic galaxy clustering and ultra-deep-field SNe Ia mocks.
+
+Key results: 3x2pt alone: mu0=0.032 +0.461/-0.404, Sigma0=-0.004 +0.078/-0.070 (sigma_mu0~0.4, sigma_Sigma0~0.07). Spec+SNe Ia: mu0=0.222 +0.425/-0.400 (sigma_mu0~0.4). Joint: mu0=0.112 +0.228/-0.239, Sigma0=-0.003 +0.059/-0.055 (sigma_mu0~0.2, sigma_Sigma0~0.06), ~1.9x improvement in mu0 over 3x2pt and ~1.8x over spec+SNe, ~23% tightening on Sigma0. All consistent with fiducial GR within ~0.5 sigma. CSST 3x2pt Sigma0 precision ~5x better than DES-Y3 (Sigma0=0.6+/-0.4); joint mu0/Sigma0 comparable to DESI+CMB-nl+DES-Y3 and KiDS-Legacy+CMB+DESI+SN; comparable to/better than Roman/LSST/Euclid forecasts.
+
+Figure insights: Corner plot (Fig 6): green joint contours are visibly tighter than blue (Spec+SN) and orange (3x2pt) for Omega_m, h, n_s, sigma8, mu0; Sigma0 is sharply peaked near zero for 3x2pt and joint (green/orange), while Spec+SN (blue) is broad/flat-ish in Sigma0, showing lensing-only sensitivity. Diagonal 1D PDFs: green narrowest, orange broadest for h and mu0; fiducial dashed lines pass through/near all contours. Correlation matrix (Fig 3): strong diagonal (yellow, R~1) with block structure for kk/gkappa/gg; off-diagonal correlations mostly weak (purple/blue) with diagonal streaks of moderate correlation (~0.4-0.8) within kk and gkappa blocks.
+
+Caveats: Single mock realization with mild statistical fluctuations; Gaussian covariance neglects non-Gaussian/super-sample terms; Limber approximation and kmax cutoff; fiducial photo-z scatter and biases; no specific MG theory (only mu0/Sigma0); nuisance parameters sampled but degeneracies remain (e.g., Sigma0 broad for spec+SN); forecasts depend on assumed CSST depth/density and may not capture real survey systematics.</description>
+    </item>
+    <item>
+      <title>[6/10] Galactic-center counterpart of galaxy-cluster $\sim70$ GeV WIMP annihilation lines</title>
+      <link>https://arxiv.org/abs/2612.34694v1</link>
+      <guid isPermaLink="false">2612.34694v1</guid>
+      <pubDate>Mon, 21 Dec 2026 12:49:37 +0000</pubDate>
+      <description>The paper tests whether the reported ~70 GeV WIMP annihilation line triads in distant Fermi-LAT galaxy clusters have a Galactic-center counterpart using 16.3-year LAT data. It finds a 72.1 GeV cross-annihilation triad and related nonad excesses near the GC, with radial profiles and control-region comparisons favoring an NFW-like halo, and a joint GC+cluster fit giving ~69.7 and ~74.2 GeV masses. The inferred GC p-wave γγ cross section is ~1e-21 cm^3 s^-1 for a single Majorana species, much smaller than in clusters.
+
+Impact note: Relevant, cluster-to-Galactic-center WIMP test with concrete spectral and radial evidence, but significance remains modest and the interpretation is model-dependent, so it is not yet a landmark detection.
+
+Dataset/simulation: Fermi-LAT P8R3 ULTRACLEANVETO events, mission weeks 9-859 (16.3 yr), zenith &lt;90 deg, HEALPix order-10 grid; 1-200 GeV in 256 logarithmic bins (s0~2.1%); Galactic-center disk G and control/anticenter disks; compared with stacked distant Fermi-LAT galaxy clusters (S/S3) and eROSITA cross-correlation (J) analyses.
+
+Key results: Detrended GC spectrum: T72 triad at 72.1 GeV, Z_l~1.84 (p~0.011, 2.3 sigma), channels {Zγγ,ZγZ,Zγh}~{1.2,0.8,1.2}; N72 nonad 1.9 sigma; blind strongest triad 71.4_{-0.4}^{+0.9} GeV (0.9 sigma) and blind nonad {69.4_{-1.5}^{+2.1},73.7_{-3.1}^{+0.7}} GeV (0.7 sigma). Combined with distant clusters: 4.4-4.6 sigma (5.9-6.1 sigma with S3; 5.0-5.2 with S3b). Joint GC+cluster fit: 69.7^{+0.5}_{-0.6} and 74.2^{+0.7}_{-0.5} GeV. Nominal NFW pp-wave γγ cross section in GC: Sigma0/(1e-22 cm3 s-1)=6.5±7.0 (G), 2.3±8.3 (3.2 deg disk), 5.5±6.0 (12.8 deg disk); GC-to-cluster boost ratios ~2.4-3.5 (S) and ~0.6-2.9 (X), ~300x smaller than clusters for pp-wave (d-wave ~300? actually ~10x, f-wave ~1x).
+
+Figure insights: Figure 1: detrended spectrum delta I of G (filled black diamonds) at low/medium resolution with control spectrum scaled by solid-angle ratio; Figure 2: blind triad scan (black solid) with strongest three triads (open magenta squares) near the a priori T72 vertical dot-dashed orange lines; Figure 3: blind nonad/triad scans of G (bottom row, magenta squares) vs cluster stacking (top row, cyan right triangles) and joint stacking+eROSITA (middle row), with control spectra showing no features; Figure 4: loss-corrected γγ cross section Sigma0 with ±1 sigma bars across GC disks/annuli vs cluster estimates; Figure 6: plane-unmasked T72 in G vs away from GC, joint colorbar for R=6.4 deg disk scanned in {l,b} steps of R/2.
+
+Caveats: GC excess is modest (2.3 sigma fixed-mass; blind triad only 0.9 sigma) and relies on cluster-derived masses/priors for the strongest claims; detrending/GPR choices, stiff-region modeling, and channel-masking rescaling introduce systematics; cross-section estimates are halo-model dependent (NFW vs cored/Burkert spans 1.5e-22 to 2e-20 cm3 s-1); boost ratios have large asymmetric errors and depend on velocity dispersion treatment (factor ~3.5 or ~1/1.4); control regions and off-GC scans are consistent but not definitive; no code/data links provided.</description>
+    </item>
+    <item>
+      <title>[7/10] Dark Matter Constraints from Cosmological Matter Power Reconstruction</title>
+      <link>https://arxiv.org/abs/2612.32967v1</link>
+      <guid isPermaLink="false">2612.32967v1</guid>
+      <pubDate>Sun, 20 Dec 2026 07:32:14 +0000</pubDate>
+      <description>The authors reconstruct the linear matter power spectrum P(k) as bandpowers over nearly five decades in wavenumber by combining Planck/ACT DR6 CMB anisotropies and lensing, DESI DR1 galaxy/quasar clustering, and high-resolution Ly-alpha forest data. They model tracers at one-loop EFT order with a Gaussian approximation to the full likelihoods, then use the reconstructed bandpowers to constrain beyond-CDM dark matter models. As examples, they derive m_WDM &gt; 4.27 keV (95% C.L.) and tight Ly-alpha limits on ultralight axions (m_a &gt;= 1e-25 eV, f_ax lesssim 10%).
+
+Impact note: A strong, method-forward cosmology result that delivers competitive new dark-matter constraints using current large-scale-structure data, though it builds on established probes rather than introducing a fundamentally new observable.
+
+Dataset/simulation: Planck 2018 (PR3) + ACT DR6 CMB primary anisotropies (P-ACT likelihood, ℓ≤1000 T, ℓ≤600 E, ACT ℓ≥600 to ℓ≈6300); ACT DR6 lensing (40≤L≤763, 10 bands) + Planck PR4 lensing (8≤L≤400, 9 bands); DESI DR1 six galaxy/quasar samples (BGS 0.1≤z≤0.4; LRG 0.4≤z≤1.1 in three bins; ELG 1.1≤z≤1.6; QSO 0.8≤z≤2.1), quasi-optimal monopole/quadrupole/hexadecapole in 18 bins, 0.02≤k≤0.20 h/Mpc; 25 high-resolution Ly-α forest spectra (14 HIRES + 11 MIKE), z=4.2,4.6,5.0,5.4, 28 points, 0.005≤k∥≤0.079 s/km (0.65≤k≤11.3 h/Mpc).
+
+Key results: Joint ΛCDM vs free bandpowers: Δχ²=112.7 for 98 combinations (PTE=0.15); CMB lensing Δχ²=10.6 for 6 (PTE=0.10); DESI Δχ²=94.2 for 84 (PTE=0.21); Ly-α Δχ²=6.7 for 8 (PTE=0.57); LRG2 alone Δχ²=31.4 for 14 (PTE=0.005). WDM: m_WDM &gt; 4.27 keV (95% C.L.) from DESI+Ly-α+CMB lensing; CMB alone or with DESI gives no meaningful keV-scale constraint. ULAs: Ly-α yields tightest constraints to date, m_a ≥ 1e-25 eV and f_ax ≲ 10% (95% C.L.); comparable to priors for m_a ≤ 1e-27 eV, tighter for 1e-26≤m_a≤1e-22 eV; extended PR4/DR6 lensing improves the 1e-27 eV bin by 11%.
+
+Figure insights: No figures inspected (tool budget reached); Fig. 3 shows reconstructed bandpowers per tracer (CMB primaries gray, lensing green, DESI blue, Ly-α red) with remarkable consistency across surveys; Fig. 4 shows ULA constraints comparable to priors at low mass and tighter at high mass.
+
+Caveats: Ly-α counterterm prior choice materially changes constraints (conservative vs ACCEL2-fixed); compressed CMB likelihoods fail for ULAs (behave like dark energy below ~1e-28 eV), requiring full CMB likelihoods; LRG2 shows a 2.8σ-ish deviation (PTE=0.005); CMB-only/DESI-only WDM limits are uninformative; bandpower reconstruction assumes ΛCDM expansion and one-loop EFT validity; joint Δχ² PTE=0.15 is not strongly discrepant but LRG2 is an outlier.</description>
+    </item>
     <item>
       <title>[8/10] From galaxy to PDF shapes: Systematics in the joint weak lensing - galaxy clustering PDF</title>
       <link>https://arxiv.org/abs/2612.31232v1</link>
@@ -40,6 +142,40 @@ Figure insights: Figure 3 (simulated Roman): multiple-reference and single-refer
 Caveats: No astrometric/PSF modeling error propagation; diagonal noise model ignores interpixel capacitance correlations; chromatic PSFs not handled; single-exposure scope with externally supplied position; photometric calibration/bandpass departures unexamined; single-reference reference-only construction fails (+1.86%); joint construction trades ~5% S/N for bias suppression; JWST results are illustrative, not bias-quantified; ±1000 K blackbody perturbation shifts bias ~0.01%, ±2-day phase shift &lt;0.08%.</description>
     </item>
     <item>
+      <title>[8/10] Real-space convolution for precision cosmology</title>
+      <link>https://arxiv.org/abs/2612.31535v1</link>
+      <guid isPermaLink="false">2612.31535v1</guid>
+      <pubDate>Fri, 18 Dec 2026 19:24:54 +0000</pubDate>
+      <description>The authors present a real-space convolution method for simulating time-ordered CMB data directly on the sky, using a pixelized instrument response/beam map rather than a parametric or harmonic beam model. It applies to arbitrary beams, scan strategies, and sky coverage, with cost set by beam-pixel count, and reproduces harmonic-space convolution with errors below mapmaking subpixel effects. Projected maps show temperature-to-polarization and E-to-B leakage for asymmetric beams, while symmetric beams remain free of such leakage down to effective r errors of order 1e-5.
+
+Impact note: A practical, general forward model for next-generation CMB simulations that directly addresses sub-1e-3 r validation and beam-induced polarization leakage, with broad applicability beyond CMB.
+
+Dataset/simulation: No real survey/cluster catalog; simulation-only CMB TOD generation. Single detector, LiteBIRD-like scan, whole sky for 600 days; validation uses 1 arcmin beam-pixel grids, Nside=16 residual regions, symmetric Gaussian FWHM=30 arcmin and elliptical Gaussian FWHM=30 arcmin x 15 arcmin; leakage tests use a CMB map from Sect. 3.1 with Stokes I-only validation and EE-only/T-only maps for leakage.
+
+Key results: Real-space TOD convolution agrees with harmonic-space convolution; centered-beam residual d-s_T RMS is 4.47e-5 sigma_s for bilinear interpolation vs 1.68e-3 sigma_s for nearest-pixel, i.e. a few nanokelvin. Symmetric beams show no discernible T-&gt;P or E-&gt;B leakage down to subpixel errors, equivalent to r error ~1e-5. Elliptical beam leakage is bounded at equivalent r ~1e-5 from T-&gt;P and ~1e-8 from E-&gt;B, about two orders below the ~1e-3 target. Context: current r&lt;0.034 at 95%, SO forecast sigma(r=0)=1.2e-3, LiteBIRD requirement delta r&lt;0.002, R2R prediction r~4e-3.
+
+Figure insights: No figures were inspected via inspect_figure; captions indicate beam clustering/truncation tradeoffs, rotation geometry, 1 arcmin beam maps, residual maps, and EE-only residual maps. Captions show clustering preserves beam shape better than truncation and that residuals are small/subpixel for symmetric beams.
+
+Caveats: Simulation-only and not a galaxy-cluster dataset; validation is strongest for Stokes I and symmetric/centered beams, with polarization leakage tested separately and dependent on beam, scan, and mapmaking. Assumes perfect beam knowledge and known sky; interpolation/subpixel errors and high-contrast elliptical beams are deliberately extreme; no direct cluster cosmology measurement or baryonic/selection systematics.</description>
+    </item>
+    <item>
+      <title>[8/10] Discovery of a compact 12,000 solar mass perturber in a quasar lens</title>
+      <link>https://arxiv.org/abs/2612.31505v1</link>
+      <guid isPermaLink="false">2612.31505v1</guid>
+      <pubDate>Fri, 18 Dec 2026 19:03:29 +0000</pubDate>
+      <description>Using spatially-resolved GRAVITY+ interferometry of the quasar lens PTJ1330-0905, the authors detect a compact ~12,000 solar-mass perturber splitting image A into four subimages. Modeling indicates a point-mass-like or truncated steep-cusp mass distribution, with abundances favoring a collapsed dark matter halo over an intermediate-mass black hole. The result is incompatible with canonical cold dark matter and points toward self-interacting dark matter with gravothermal collapse.
+
+Impact note: A rare, direct low-mass lensing detection with strong implications for dark matter microphysics and the CDM paradigm, though based on a single system.
+
+Dataset/simulation: VLTI/GRAVITY+ (GRAVITY-wide, R~500, LGT/LGS) observations of quasar lens PTJ1330-0905 in 2026; 16 obs image A, 16 B, 15 C, 26 D; combined with LBT astrometry and lens/BLR modeling.
+
+Key results: Image A is split into four subimages; point-mass perturber M_p=11,490^{+1,100}_{-2,700} M_sun at fiducial z_l=0.9, offset Δx_p=-307^{+26}_{-27} μas, Δy_p=-421^{+34}_{-24} μas (~0.52 mas SW of image A). Enclosed mass within Einstein radius and subimage distances; surface density ≳10^3 M_sun/pc^2; mass range ~5×10^3-2×10^4 M_sun including redshift uncertainty. Lens: κ(A)=0.455, Σ_cr=2,330 M_sun/pc^2, host halo ~2.8×10^12 M_sun, local DM fraction ~0.65-0.80. Abundances favor collapsed SIDM halo over IMBH; canonical CDM halos disfavored.
+
+Figure insights: Figure 3: macro-only image A is a single elongated BLR (stretch x18.4, PA 56°); adding the perturber splits it into four subimages with flux fractions ~48%, 15%, 35%, and 0.4%, with the perturber star near the caustic and the dotted Einstein-radius circle; source-plane caustic cuts through the BLR, producing the W-feature/subimage structure.
+
+Caveats: Single-lens result; perturber properties depend on lens redshift and BLR model; point mass vs truncated steep cusp not uniquely distinguished; IMBH vs SIDM abundance inference relies on formation/seeding assumptions; data-reduction strategy checks mitigate but do not eliminate systematics; no direct dynamical mass measurement.</description>
+    </item>
+    <item>
       <title>[7/10] Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data</title>
       <link>https://arxiv.org/abs/2612.30936v1</link>
       <guid isPermaLink="false">2612.30936v1</guid>
@@ -72,6 +208,23 @@ Key results: Under H_C: epsilon_1=-0.180_{-0.267}^{+0.279} mag and eta_0=0.094_{
 Figure insights: Figure 3 (7-parameter corner plot, identical 87 pairs, all parameters marginalized): blue H_C contours are tight and compact in epsilon_1 (~-0.2) and eta_0 (~0.1), while orange H_O contours are much broader and shifted (epsilon_1 down to ~-1.5, eta_0 up to ~1.5), with strong negative epsilon_1-eta_0 correlation in both; l_m (~11.0 pc), s_CRS (~0.4 mag), s_GC (~0.2-0.3 mag) and delta_cal,GC (~0.0) are similar between the two cases; 1D marginals show H_C narrower/taller peaks for epsilon_1 and eta_0, while H_O is broader/flatter.
 
 Caveats: Separation hinges on the assumed cluster X-ray propagation response, not on probe count; H_O restores collinearity and shifts epsilon_1 by 0.631 mag. Independent X-ray slope leaves epsilon_1 and optical duality strongly coupled. Overlap-only redshift window (0.462&lt;=z&lt;=0.826) widens sigma(epsilon_1) from 0.28 to ~0.9 mag. Prior-box effects inflate single-probe marginals; contraction ratios depend on priors and response. Cluster distances rely on hydrostatic equilibrium and gas-profile assumptions; CRS rely on fixed l_m and 10% floor. All joint models remain compatible with constant luminosity and exact CDDR; no detection of duality violation.</description>
+    </item>
+    <item>
+      <title>[6/10] The Atacama Cosmology Telescope: Multi-year Light Curves of Millimetre-Bright Variable Sources with Sub-Week Cadences</title>
+      <link>https://arxiv.org/abs/2612.31655v1</link>
+      <guid isPermaLink="false">2612.31655v1</guid>
+      <pubDate>Fri, 18 Dec 2026 21:12:49 +0000</pubDate>
+      <description>The authors present the first public multi-year millimetre light curves from the Atacama Cosmology Telescope for 205 bright compact sources (2013-2022) at 95, 147 and 225 GHz with sub-week cadence, mostly blazars and other AGN. They quantify variability with fractional rms, maximum flux variation and structure functions, find strong V_max-V_rms correlation and morphology differences between blazars and non-blazar AGN, and validate flux calibration against ALMA. The work demonstrates that CMB surveys can deliver large-area, high-cadence mm monitoring for relativistic-jet studies and population-wide AGN characterization.
+
+Impact note: A useful first public ACT light-curve data release with broad AGN/jet-physics utility, but it is not a direct galaxy-cluster or cosmology breakthrough.
+
+Dataset/simulation: ACT (Atacama Cosmology Telescope) DR4/DR6 nighttime maps, 2013-2022, 95/147/225 GHz; 205 bright compact sources (90% cross-matched to Roma-BZCAT blazars; 2 planetary nebulae, rest AGN), minimum cadence 1 day, 41% of points separated by 1 day, 91% by &lt;=10 d, 95% by &lt;=22 d; ~4,400 deg2 (2013-2015) then ~18,000 deg2 (2016-2022).
+
+Key results: Strong positive correlation between V_max and V_rms (binned medians slightly below Gaussian expectation); structure-function slope increases with variability amplitude; 95 GHz structure functions reach larger slopes than 147 GHz; non-blazar radio sources have shallower SF slopes than blazars; two planetary nebulae (IC 0418, NGC 6572) show low variability (chi2/dof 315.0/176, 176.5/184, 124.6/89 and 186.0/68, 131.5/72, 54.1/51 at 95/147/225 GHz); responsivity and gain uncertainties ~2-6% (~10% at 225 GHz), dominating flux uncertainties; flux scale consistent with ALMA within calibration uncertainties.
+
+Figure insights: Figure 9 (ACT-S J0210.7-5100): log(SF/mJy) rises roughly linearly with log(tau/day) from ~4.7 at tau~1 d to ~8.0 at tau~400 d; 95 GHz (orange) and 147 GHz (blue) track closely with slopes a=0.59 and 0.58, while 225 GHz (grey) is systematically higher/shallower (a=0.48); all bands flatten/turn over at the longest lags (~6.2 in log tau), consistent with saturation/noise.
+
+Caveats: Nighttime-only sampling and weather/instrument gaps mean no year-round coverage; 225 GHz is noisier and interpreted cautiously; band-centre calibration differences vs finalized passbands ~1-3% (~7% for f090-PA3); responsivity uncertainty heavy tails inflate chi2 and may mimic variability; sample is bright/compact and blazar-dominated, so population trends may not generalize; structure-function slopes are sensitive to uneven sampling and non-Gaussian light curves.</description>
     </item>
     <item>
       <title>[5/10] Cosmological parameters measurements with very-high energy gamma rays</title>

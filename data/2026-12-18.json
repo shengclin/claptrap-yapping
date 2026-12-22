@@ -1,7 +1,7 @@
 {
   "date_str": "2026-12-18",
-  "generated_at": "2026-12-21T10:57:50.724376Z",
-  "total_fetched": 5,
+  "generated_at": "2026-12-22T10:28:15.535646Z",
+  "total_fetched": 9,
   "categories": [
     "astro-ph"
   ],
@@ -139,6 +139,236 @@
       }
     },
     {
+      "arxiv_id": "2612.31535",
+      "version": 1,
+      "title": "Real-space convolution for precision cosmology",
+      "authors": [
+        "A. Basyrov",
+        "J. Errard",
+        "R. Stompor"
+      ],
+      "abstract": "Next-generation cosmic microwave background (CMB) experiments aim to measure the tensor-to-scalar ratio $r$ with an uncertainty of about $10^{-3}$ or below. A detection at this level has to be validated with simulations, which require an accurate model of the instrument and of its sky response pattern, and the beam in particular. We present a general convolution method acting on the sky in real space at the level of the time-ordered data (TOD). The method takes this sky response pattern as a pixelized map, so it applies to arbitrary patterns and needs neither a parametric model nor a harmonic representation of the beam. It applies to any scan strategy and sky coverage, and its computational cost depends on the number of beam pixels and not on the band limit or the asymmetry of the beam. The simulated TOD reproduce the convolution in harmonic space for both symmetric and asymmetric beams, with errors dominated by extra smoothing due to the interpolation procedure, which our mapmaking removes, and otherwise subdominant to the subpixel error of the mapmaking. When projected on the sky using a standard mapmaking procedure, these simulations result in clearly discernible leakage from temperature to polarization and from $E$- to $B$-modes for asymmetric beams, but are free of such an effect for symmetric beams down to the subpixel errors, corresponding to the effective error on $r$ of order $10^{-5}$, which is below the science goals of ongoing and forthcoming CMB experiments. The method can be extended to sidelobes, a beam dependence on the half-wave plate angle, pointing errors, and other sky-dependent effects. Thus, it provides a single forward model in which the instrument observes the sky with all its known imperfections, for CMB experiments and any other telescope whose response, e.g., the point spread function, is known in real space.",
+      "primary_category": "astro-ph.IM",
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-18T19:24:54Z",
+      "updated": "2026-12-18T19:24:54Z",
+      "abs_url": "https://arxiv.org/abs/2612.31535v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31535v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors present a real-space convolution method for simulating time-ordered CMB data directly on the sky, using a pixelized instrument response/beam map rather than a parametric or harmonic beam model. It applies to arbitrary beams, scan strategies, and sky coverage, with cost set by beam-pixel count, and reproduces harmonic-space convolution with errors below mapmaking subpixel effects. Projected maps show temperature-to-polarization and E-to-B leakage for asymmetric beams, while symmetric beams remain free of such leakage down to effective r errors of order 1e-5.",
+      "impact_score": 8,
+      "impact_note": "A practical, general forward model for next-generation CMB simulations that directly addresses sub-1e-3 r validation and beam-induced polarization leakage, with broad applicability beyond CMB.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "No real survey/cluster catalog; simulation-only CMB TOD generation. Single detector, LiteBIRD-like scan, whole sky for 600 days; validation uses 1 arcmin beam-pixel grids, Nside=16 residual regions, symmetric Gaussian FWHM=30 arcmin and elliptical Gaussian FWHM=30 arcmin x 15 arcmin; leakage tests use a CMB map from Sect. 3.1 with Stokes I-only validation and EE-only/T-only maps for leakage.",
+        "method_and_assumptions": "Real-space convolution of the sky with a pixelized beam at the level of time-ordered data, using weighted beam nodes/clusters, bilinear/nearest-pixel interpolation, Rodrigues/pointing rotations, spin-2 polarization correction, HWP modulation, and standard mapmaking. Assumes the beam is known/perfectly modeled, arbitrary scan/coverage, no parametric beam or harmonic representation, and that mapmaking treats beams as symmetric so asymmetry leaks T->P and E->B.",
+        "key_results": "Real-space TOD convolution agrees with harmonic-space convolution; centered-beam residual d-s_T RMS is 4.47e-5 sigma_s for bilinear interpolation vs 1.68e-3 sigma_s for nearest-pixel, i.e. a few nanokelvin. Symmetric beams show no discernible T->P or E->B leakage down to subpixel errors, equivalent to r error ~1e-5. Elliptical beam leakage is bounded at equivalent r ~1e-5 from T->P and ~1e-8 from E->B, about two orders below the ~1e-3 target. Context: current r<0.034 at 95%, SO forecast sigma(r=0)=1.2e-3, LiteBIRD requirement delta r<0.002, R2R prediction r~4e-3.",
+        "caveats": "Simulation-only and not a galaxy-cluster dataset; validation is strongest for Stokes I and symmetric/centered beams, with polarization leakage tested separately and dependent on beam, scan, and mapmaking. Assumes perfect beam knowledge and known sky; interpolation/subpixel errors and high-contrast elliptical beams are deliberately extreme; no direct cluster cosmology measurement or baryonic/selection systematics.",
+        "relevance": "Directly relevant to precision CMB cosmology and r-validation rather than galaxy clusters: it provides a reusable forward model for TOD generation with arbitrary real-space beams, quantifies leakage and effective r errors, and is useful as a systematic check for next-generation CMB experiments. It does not itself constrain cluster masses, cosmological parameters from clusters, or cluster scaling relations.",
+        "code_links": [
+          "https://github.com/ArtemBasyrov/tod_generation_mapbased_beam",
+          "https://github.com/CMBSciPol/furax"
+        ],
+        "tool_calls_used": 6,
+        "figure_insights": "No figures were inspected via inspect_figure; captions indicate beam clustering/truncation tradeoffs, rotation geometry, 1 arcmin beam maps, residual maps, and EE-only residual maps. Captions show clustering preserves beam shape better than truncation and that residuals are small/subpixel for symmetric beams.",
+        "figures": [
+          {
+            "index": 1,
+            "caption": "Figure 2: Clustering of a beam pixel map, shown on a coarse grid. Left: beam weights bsb_{s}. The black contour separates the main lobe from the tail, which holds the fraction ftailf_{\\mathrm{tail}} of the power. Right: the clustered beam. The main lobe keeps its pixels, and the pixels of the tail are merged into clusters, outlined in green, each represented by 𝒄^k\\hat{\\boldsymbol{c}}_{k} (green dots, with area proportional to the summed weight WkW_{k}). For the cluster 𝒞k\\mathcal{C}_{k}, shown in orange, the open circle is its k-means++ seed, and the arrow leads to the representative that the Lloyd iterations reach (the filled orange circle). Each representative lies at the weighted mean of its members, so it sits close to the inner edge of the tail, where most of their weight lies.",
+            "image_url": "https://arxiv.org/html/2612.31535v1/clustering_scheme.png"
+          },
+          {
+            "index": 2,
+            "caption": "Figure 4: Illustration of the beam pattern under rotation. Gray lines are the HEALPix pixel boundaries. The red line is the scanning path, and the black cross is the pointing of the detector. The beam pattern presented is for a symmetric Gaussian beam. Blue and green dots show the beam nodes for the same beam centered at the same pointing for two values of the orientation angle ψt\\psi_{t}. The dashed circle outlines the symmetric Gaussian beam. The two orientations place the beam pixels in different HEALPix pixels.",
+            "image_url": "https://arxiv.org/html/2612.31535v1/beam_pattern_illustration.png"
+          },
+          {
+            "index": 3,
+            "caption": "Figure 6: Beam pixel maps used in the validation tests, on a grid of 1′1^{\\prime} resolution. The axes are the offsets from the pointing, and each Gaussian component is normalized to unit peak amplitude. The dashed lines mark zero right ascension and zero declination, so they cross at the pointing. Left: Gaussian beam with FWHM=30′\\mathrm{FWHM}=30^{\\prime} centered on the pointing. Middle: the same beam offset by 30′30^{\\prime}. Right: the offset 30′30^{\\prime} beam combined with a Gaussian beam with FWHM=15′\\mathrm{FWHM}=15^{\\prime} offset by 20′20^{\\prime} along each axis.",
+            "image_url": "https://arxiv.org/html/2612.31535v1/gaussian_beam_pixel_map.png"
+          }
+        ],
+        "figures_inspected": 0
+      }
+    },
+    {
+      "arxiv_id": "2612.31505",
+      "version": 1,
+      "title": "Discovery of a compact 12,000 solar mass perturber in a quasar lens",
+      "authors": [
+        "GRAVITY+ collaboration",
+        ":",
+        "K. Abd El Dayem",
+        "R. Abuter",
+        "N. Aimar",
+        "A. Berdeu",
+        "J. -P. Berger",
+        "G. E. V. Blomfield",
+        "G. Bourdarot",
+        "W. Brandner",
+        "Y. Cao",
+        "C. Correia",
+        "S. Cueves Cardona",
+        "R. Davies",
+        "D. Defrère",
+        "L. Delit",
+        "F. Delplancke-Ströbele",
+        "A. Drescher",
+        "F. Drewes",
+        "F. Eisenhauer",
+        "L. Esteras Otal",
+        "M. Fabricius",
+        "H. Feuchtgruber",
+        "F. S. Firmbach",
+        "S. Flesch",
+        "R. A. Flores-Meza",
+        "N. M. Förster Schreiber",
+        "A. Foschi",
+        "Q. Fournier",
+        "V. Gamez-Rosas",
+        "P. Garcia",
+        "R. Garcia Lopez",
+        "R. Genzel",
+        "S. Gillessen",
+        "T. Gomes",
+        "F. Gonté",
+        "V. Gopinath",
+        "J. Graf",
+        "M. Hartl",
+        "X. Haubois",
+        "F. Haussmann",
+        "L. C. Ho",
+        "S. F. Hönig",
+        "M. Houllé",
+        "S. Joharle",
+        "J. Kammerer",
+        "A. Kaufer",
+        "P. Kervella",
+        "J. Kolb",
+        "L. Kreidberg",
+        "L. Labadie",
+        "S. Lacour",
+        "O. Lai",
+        "R. Laugier",
+        "J. -B. Le Bouquin",
+        "J. Leftley",
+        "R. Li",
+        "K. A. Long",
+        "B. Lopez",
+        "D. Lutz",
+        "F. Mang",
+        "L. A. Martínez-Vázquez",
+        "A. Mérand",
+        "F. Millour",
+        "M. Montargès",
+        "N. More",
+        "N. Morujão",
+        "H. Nowacki",
+        "M. Nowak",
+        "S. Oberti",
+        "J. Osorno",
+        "T. Ott",
+        "C. Paladini",
+        "S. Pappert",
+        "T. Paumard",
+        "K. Perraut",
+        "G. Perrin",
+        "R. Petrov",
+        "P. O. Petrucci",
+        "N. Pourré",
+        "S. Rabien",
+        "C. Rau",
+        "D. C. Ribeiro",
+        "C. Ricci",
+        "S. Robbe-Dubois",
+        "M. Sadun Bordoni",
+        "M. Salman",
+        "J. Sanchez-Bermudez",
+        "J. Sauter",
+        "M. Scialpi",
+        "J. Scigliuto",
+        "J. Shangguan",
+        "T. T. Shimizu",
+        "F. Soulez",
+        "C. Straubmeier",
+        "E. Sturm",
+        "M. Subroweit",
+        "C. Sykes",
+        "L. J. Tacconi",
+        "M. J. Temple",
+        "P. Thevenet",
+        "V. Thoss",
+        "G. Ulbricht",
+        "I. Urso",
+        "F. Vincent",
+        "S. von Fellenberg",
+        "E. Wieprecht",
+        "J. Woillez",
+        "C. Wolf",
+        "G. Zins"
+      ],
+      "abstract": "The universe is expected to be filled with dark objects that interact with their surroundings primarily through gravity. This includes dark matter halos that host all massive galaxies in the universe, and free-floating intermediate mass black holes. Observations of flux anomalies of gravitationally-lensed quasars hint towards a population of low-mass dark matter halos of order million solar masses, with characteristics that challenge the cold dark matter (CDM) paradigm of the standard model of cosmology. Here, we report the discovery of a perturber of $\\sim$12,000 solar masses towards image A of the quasar lens PTJ1330-0905 via spatially-resolved interferometric observations with the GRAVITY+ instrument. Data modelling shows that the perturber splits image A of the quasar's broad line region into four subimages. The perturber is required to be compact and its mass distribution is consistent with a point mass or a truncated steep cusp. Based on abundances, a collapsed dark matter halo is favoured over an intermediate mass black hole as the origin of the perturber. Such low-mass compact halos are expected in models of self-interacting dark matter, where a velocity-dependent cross section leads to gravothermal collapse. The observations are incompatible with halos formed of canonical CDM.",
+      "primary_category": "astro-ph.GA",
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO",
+        "hep-ex"
+      ],
+      "published": "2026-12-18T19:03:29Z",
+      "updated": "2026-12-18T19:03:29Z",
+      "abs_url": "https://arxiv.org/abs/2612.31505v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31505v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "Using spatially-resolved GRAVITY+ interferometry of the quasar lens PTJ1330-0905, the authors detect a compact ~12,000 solar-mass perturber splitting image A into four subimages. Modeling indicates a point-mass-like or truncated steep-cusp mass distribution, with abundances favoring a collapsed dark matter halo over an intermediate-mass black hole. The result is incompatible with canonical cold dark matter and points toward self-interacting dark matter with gravothermal collapse.",
+      "impact_score": 8,
+      "impact_note": "A rare, direct low-mass lensing detection with strong implications for dark matter microphysics and the CDM paradigm, though based on a single system.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "VLTI/GRAVITY+ (GRAVITY-wide, R~500, LGT/LGS) observations of quasar lens PTJ1330-0905 in 2026; 16 obs image A, 16 B, 15 C, 26 D; combined with LBT astrometry and lens/BLR modeling.",
+        "method_and_assumptions": "Spatially-resolved interferometric phase/visibility modeling of the broad-line region (BLR) through a macrolens plus compact perturber; joint macrolens+BLR fit, point-mass and truncated power-law perturber models, lens redshift uncertainty propagated, abundance estimates using lens convergence/surface density and abundance matching. Assumes lens redshift fiducial z_l=0.9, BLR geometry/velocity field, and standard lensing/ray-tracing; baryonic/feedback and perturber substructure are not fully modeled.",
+        "key_results": "Image A is split into four subimages; point-mass perturber M_p=11,490^{+1,100}_{-2,700} M_sun at fiducial z_l=0.9, offset Δx_p=-307^{+26}_{-27} μas, Δy_p=-421^{+34}_{-24} μas (~0.52 mas SW of image A). Enclosed mass within Einstein radius and subimage distances; surface density ≳10^3 M_sun/pc^2; mass range ~5×10^3-2×10^4 M_sun including redshift uncertainty. Lens: κ(A)=0.455, Σ_cr=2,330 M_sun/pc^2, host halo ~2.8×10^12 M_sun, local DM fraction ~0.65-0.80. Abundances favor collapsed SIDM halo over IMBH; canonical CDM halos disfavored.",
+        "caveats": "Single-lens result; perturber properties depend on lens redshift and BLR model; point mass vs truncated steep cusp not uniquely distinguished; IMBH vs SIDM abundance inference relies on formation/seeding assumptions; data-reduction strategy checks mitigate but do not eliminate systematics; no direct dynamical mass measurement.",
+        "relevance": "Provides a rare, high-precision compact-object lensing constraint relevant to low-mass dark-matter halos, IMBHs, and SIDM gravothermal collapse; a concrete test case for CDM vs self-interacting dark matter and for compact-object lensing systematics.",
+        "code_links": [
+          "https://github.com/lenstronomy/lenstronomy",
+          "https://www.eso.org/sci/software/pipelines/",
+          "https://gitlab.obspm.fr/gravity-devs/gravi_tools"
+        ],
+        "tool_calls_used": 6,
+        "figure_insights": "Figure 3: macro-only image A is a single elongated BLR (stretch x18.4, PA 56°); adding the perturber splits it into four subimages with flux fractions ~48%, 15%, 35%, and 0.4%, with the perturber star near the caustic and the dotted Einstein-radius circle; source-plane caustic cuts through the BLR, producing the W-feature/subimage structure.",
+        "figures": [
+          {
+            "index": 2,
+            "caption": "Figure 3: Perturbation of the BLR model of image A by the macrolens and the perturber. The coloured circles are sample BLR clouds ray-traced through the lensing configuration with the colour indicating their velocities. The black crosses indicate the continuum position. (a) The BLR model for image A lensed only by the macrolens. (b) Splitting of image A into four subimages when including the perturber lensing. The star symbol indicates the perturber position and the dotted line represents the Einstein radius of the perturber. The black line highlights the critical line of the perturber lens. (c) Source plane caustic lines with respect to the position of the BLR. (d) Zoomed-in source plane BLR model showing the cut of the caustic through the BLR.",
+            "image_url": "https://arxiv.org/html/2612.31505v1/J1330_blr_A_perturbed.png"
+          },
+          {
+            "index": 1,
+            "caption": "Figure 1: Near-infrared KK-band image of PTJ1330 taken with the GRAVITY+ acquisition camera. The images ACBD and the lensing galaxy L are labelled. We also show the critical curve of the macrolens singular isothermal elliptical potential (solid line), the predicted image positions (blue circles) as well as the quasar position (yellow star).",
+            "image_url": "https://arxiv.org/html/2612.31505v1/ptj1330_gravity_acq.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    },
+    {
       "arxiv_id": "2612.30936",
       "version": 1,
       "title": "Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data",
@@ -250,6 +480,70 @@
             "index": 2,
             "caption": "Figure 8: Seven-parameter posterior comparison across asymmetric cluster-error prescriptions on the identical 87-pair dataset under ℋC\\mathcal{H}_{\\rm C}. Blue: primary normalized latent-offset model; orange: archived-code error sides with linear propagated widths; green: printed-equation error sides with linear propagated widths; grey: archived-code error sides with logarithmic endpoint widths. Contours enclose 68% and 95.45% posterior mass.",
             "image_url": "https://arxiv.org/html/2612.30501v1/fig8.png"
+          }
+        ],
+        "figures_inspected": 1
+      }
+    },
+    {
+      "arxiv_id": "2612.31655",
+      "version": 1,
+      "title": "The Atacama Cosmology Telescope: Multi-year Light Curves of Millimetre-Bright Variable Sources with Sub-Week Cadences",
+      "authors": [
+        "Xiaoyi Ma",
+        "Adam D. Hincks",
+        "Erika Hornecker",
+        "Allen Foster",
+        "Cristian Vargas",
+        "Rolando Dunner",
+        "Mark Devlin",
+        "Jo Dunkley",
+        "Yilun Guan",
+        "Carlos Hervias-Caimapo",
+        "Kevin Huffenberger",
+        "Sigurd Naess",
+        "Bruce Partridge",
+        "Suzanne T. Staggs",
+        "Edward J. Wollack"
+      ],
+      "abstract": "We present multi-year millimetre (mm) light curves for 205 bright, compact sources observed by the Atacama Cosmology Telescope between 2013 and 2022 at 95, 147 and 225 GHz, with a minimum sampling cadence of one day. 90\\% of the sources are cross-matched to Roma-BZCAT blazars, and apart from two planetary nebulae, the remaining are consistent with active galactic nuclei (AGN). Almost all the sources exhibit substantial variability, including isolated flares, outbursts, and gradual long-term changes. We characterise this behaviour using fractional rms variability, V$_{rms}$, maximum flux variation, V$_{max}$, and structure function (SF), the distributions of which are broadly similar at 95 and 147 GHz, while the noisier 225 GHz measurements are interpreted with caution. We find a strong correlation between V$_{max}$ and V$_{rms}$, and a weaker relation between variability amplitude and SF slope. The non-blazar radio sources generally have shallower slope to their SFs than blazars, and the two planetary nebulae show expected low variability. The diversity of light-curve morphologies is consistent with contributions from both intrinsic jet disturbances and geometric Doppler modulation. These results represent the first public release of light curves from ACT. We analyze the various sources of uncertainty in the light curves, including detector noise, variations in sensitivity under changing observing conditions, and calibration of incident power to flux density. We validate the flux calibration against Atacama Large mm/sub-mm Array light curves. We demonstrate that cosmic microwave background surveys can provide large-area, high-cadence mm monitoring, yielding valuable data for testing relativistic-jet models, investigating variability mechanisms in individual sources, characterizing population-wide trends among bright mm AGN, and selecting targets for multi-wavelength follow-up.",
+      "primary_category": "astro-ph.GA",
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-18T21:12:49Z",
+      "updated": "2026-12-18T21:12:49Z",
+      "abs_url": "https://arxiv.org/abs/2612.31655v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31655v1",
+      "is_cross_list": false,
+      "matched_categories": [
+        "astro-ph"
+      ],
+      "matched_topics": [
+        "cosmology"
+      ],
+      "summary": "The authors present the first public multi-year millimetre light curves from the Atacama Cosmology Telescope for 205 bright compact sources (2013-2022) at 95, 147 and 225 GHz with sub-week cadence, mostly blazars and other AGN. They quantify variability with fractional rms, maximum flux variation and structure functions, find strong V_max-V_rms correlation and morphology differences between blazars and non-blazar AGN, and validate flux calibration against ALMA. The work demonstrates that CMB surveys can deliver large-area, high-cadence mm monitoring for relativistic-jet studies and population-wide AGN characterization.",
+      "impact_score": 6,
+      "impact_note": "A useful first public ACT light-curve data release with broad AGN/jet-physics utility, but it is not a direct galaxy-cluster or cosmology breakthrough.",
+      "review": {
+        "source": "arxiv-html",
+        "skill_name": "astro-paper-review",
+        "dataset_or_sim": "ACT (Atacama Cosmology Telescope) DR4/DR6 nighttime maps, 2013-2022, 95/147/225 GHz; 205 bright compact sources (90% cross-matched to Roma-BZCAT blazars; 2 planetary nebulae, rest AGN), minimum cadence 1 day, 41% of points separated by 1 day, 91% by <=10 d, 95% by <=22 d; ~4,400 deg2 (2013-2015) then ~18,000 deg2 (2016-2022).",
+        "method_and_assumptions": "Nighttime-only map-making, map rejection, matched filtering and light-curve extraction; variability characterized by fractional rms (V_rms), maximum variation (V_max) and structure-function slope; uncertainties from map noise, detector responsivity and gain calibration (incl. Planck-based correction), validated against ALMA; assumes nighttime beam/calibration stability, synchrotron spectral index ~-0.7, and that responsivity/gain uncertainties dominate over instrument noise for bright sources.",
+        "key_results": "Strong positive correlation between V_max and V_rms (binned medians slightly below Gaussian expectation); structure-function slope increases with variability amplitude; 95 GHz structure functions reach larger slopes than 147 GHz; non-blazar radio sources have shallower SF slopes than blazars; two planetary nebulae (IC 0418, NGC 6572) show low variability (chi2/dof 315.0/176, 176.5/184, 124.6/89 and 186.0/68, 131.5/72, 54.1/51 at 95/147/225 GHz); responsivity and gain uncertainties ~2-6% (~10% at 225 GHz), dominating flux uncertainties; flux scale consistent with ALMA within calibration uncertainties.",
+        "caveats": "Nighttime-only sampling and weather/instrument gaps mean no year-round coverage; 225 GHz is noisier and interpreted cautiously; band-centre calibration differences vs finalized passbands ~1-3% (~7% for f090-PA3); responsivity uncertainty heavy tails inflate chi2 and may mimic variability; sample is bright/compact and blazar-dominated, so population trends may not generalize; structure-function slopes are sensitive to uneven sampling and non-Gaussian light curves.",
+        "relevance": "Provides the first public ACT multi-year mm light-curve library, enabling population-wide variability statistics, relativistic-jet model tests, individual-source mechanism studies, and target selection for multi-wavelength follow-up; already used for IceCube cross-correlation (no global neutrino signal) and SMBH-binary candidate identification; relevant to cluster/cosmology via CMB-survey data reuse and AGN contamination/monitoring.",
+        "code_links": [
+          "https://lambda.gsfc.nasa.gov/product/act/index.html",
+          "https://github.com/skiehl/lcsim"
+        ],
+        "tool_calls_used": 5,
+        "figure_insights": "Figure 9 (ACT-S J0210.7-5100): log(SF/mJy) rises roughly linearly with log(tau/day) from ~4.7 at tau~1 d to ~8.0 at tau~400 d; 95 GHz (orange) and 147 GHz (blue) track closely with slopes a=0.59 and 0.58, while 225 GHz (grey) is systematically higher/shallower (a=0.48); all bands flatten/turn over at the longest lags (~6.2 in log tau), consistent with saturation/noise.",
+        "figures": [
+          {
+            "index": 1,
+            "caption": "Figure 9: Structure functions for ACT-S J0210.7−-5100, whose light curves are shown in panel (d) of Figure 4, across three ACT frequency bands. The dotted line is the result of fitting a line as described in equation 17. For this structure function, the slopes are a=0.59a=0.59, 0.580.58 and 0.480.48 for 95, 147 and 225 GHz, respectively; these are all consistent with a red noise process. The critical timescales are 112, 112 and 232 days for 95, 147 and 225 GHz, respectively. Note that the data points are highly correlated.",
+            "image_url": "https://arxiv.org/html/2612.31655v1/sf_eg_paper.png"
           }
         ],
         "figures_inspected": 1
